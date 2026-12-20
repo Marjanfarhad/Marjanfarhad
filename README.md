@@ -8,7 +8,7 @@ Former **National EPI Monitoring & Evaluation Focal Point, Ministry of Public He
 
 My work has included national and subnational immunization monitoring, data verification, performance follow-up, and contribution to monitoring tools and capacity-building activities.
 
-**[View the detailed professional portfolio](portfolio/index.html)**
+**[View the public professional portfolio](https://marjanfarhad.github.io/Marjanfarhad/)**
 
 ---
 
@@ -59,6 +59,7 @@ My technical approach emphasizes clear audience definitions, evidence-informed m
 - Pashto — Native
 - Dari — Fluent
 - English — Professional Working Proficiency
+- Hindi — Working knowledge
 
 ## Proposed Consultancy Focus
 
