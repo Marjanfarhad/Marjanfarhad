@@ -32,7 +32,7 @@ button,select,input[type=checkbox],input[type=radio],label{cursor:pointer}
 .chrome-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .chrome-switcher{min-height:44px;max-width:230px;padding:8px 30px 8px 10px;border:1px solid var(--color-border);border-radius:var(--radius-inner);background:var(--color-surface);color:var(--color-fg)}
 .chrome-back svg,.chrome-cta svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.demo-banner{width:min(100% - 28px,var(--container-width));margin:16px auto 0;padding:12px 16px;border:1px solid var(--color-border);border-left:4px solid var(--color-primary);border-radius:var(--radius-inner);background:var(--color-accent-soft,#ccfbf1);color:var(--color-fg);font-weight:700}
+.demo-banner{width:min(100% - 28px,var(--container-width));margin:16px auto 0;padding:12px 16px;border:1px solid var(--color-border);border-left:4px solid var(--color-primary);border-radius:var(--radius-inner);background:var(--color-accent-soft);color:var(--color-fg);font-weight:700}
 .independence-footer{margin-top:32px;padding:18px 0;border-top:1px solid var(--color-border);background:var(--color-surface-subtle);color:var(--color-muted)}
 .independence-footer .inner{width:min(100% - 28px,var(--container-width));margin:auto;font-size:.88rem}
 .independence-footer strong{color:var(--color-fg)}
