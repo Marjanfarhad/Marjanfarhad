@@ -1,7 +1,7 @@
 :root{
   --color-bg:#f8fafc;--color-surface:#fff;--color-surface-subtle:#f1f5f9;
   --color-fg:#0f172a;--color-muted:#475569;--color-primary:#0f766e;
-  --color-primary-hover:#115e59;--color-primary-fg:#fff;--color-border:#e2e8f0;
+  --color-primary-hover:#115e59;--color-primary-fg:#fff;--color-border:#e2e8f0;--color-accent-soft:#ccfbf1;--color-chart-secondary:#94a3b8;
   --status-optimal-bg:#dcfce7;--status-optimal-fg:#166534;
   --status-watch-bg:#fef3c7;--status-watch-fg:#92400e;
   --status-action-bg:#fee2e2;--status-action-fg:#991b1b;
@@ -60,8 +60,8 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;min-height:20px;ac
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
  .subpage-chrome,.noprint,.tool-btn,.chrome-tools{display:none!important}
- body{background:#fff!important;color:#111!important}
- .independence-footer{background:#fff!important;color:#222!important}
+ body{background:#fff!important;color:var(--color-fg)!important}
+ .independence-footer{background:#fff!important;color:var(--color-muted)!important}
  .independence-footer strong{color:#111!important}
  .tablewrap,.table-wrap{overflow:visible!important}
  table{width:100%!important;font-size:9pt}
