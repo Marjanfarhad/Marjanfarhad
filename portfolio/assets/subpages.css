@@ -45,7 +45,7 @@ button,select,input[type=checkbox],input[type=radio],label{cursor:pointer}
 .tablewrap,.table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;position:relative;border-radius:var(--radius-inner)}
 .tablewrap:after,.table-wrap:after{content:"";position:sticky;right:0;display:block;width:8px;height:1px;box-shadow:5px 0 8px rgb(15 23 42 / .08)}
 table{font-variant-numeric:tabular-nums}
-input,select,textarea{max-width:100%;min-height:44px;border:1px solid var(--color-border);border-radius:var(--radius-inner);padding:9px 11px;background:var(--color-surface);color:var(--color-fg)}
+input,select,textarea{cursor:pointer;max-width:100%;min-height:44px;border:1px solid var(--color-border);border-radius:var(--radius-inner);padding:9px 11px;background:var(--color-surface);color:var(--color-fg)}
 input[type=checkbox],input[type=radio]{width:20px;height:20px;min-height:20px;accent-color:var(--color-primary)}
 @media(max-width:767px){
  .chrome-inner{align-items:flex-start}
