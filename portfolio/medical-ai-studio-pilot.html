@@ -7,18 +7,23 @@
   <meta name="description" content="Sample pre-production pilot brief and four-gate quality assurance checklist for a trilingual (Pashto, Dari, English) routine immunization, polio, and zero-dose educational video demonstration." />
   <style>
     :root {
-      --color-bg: #f8fafc; --color-surface: #ffffff; --color-surface-subtle: #f1f5f9;
-      --color-fg: #0f172a; --color-muted: #475569; --color-primary: #0f4c5c;
-      --color-primary-hover: #0b3945; --color-primary-soft: #e6eff2; --color-accent: #155e75;
-      --color-border: #cbd5e1; --color-border-subtle: #e2e8f0;
-      --color-gate-ready-bg: #ecfdf5; --color-gate-ready-fg: #065f46; --color-gate-ready-border: #a7f3d0;
-      --color-gate-hold-bg: #fef3c7; --color-gate-hold-fg: #92400e; --color-gate-hold-border: #fde68a;
-      --radius-outer: 16px; --radius-mid: 12px; --radius-inner: 8px;
-      --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px;
-      --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px;
-      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-rtl: "Noto Naskh Arabic", "Noto Sans Arabic", "Amiri", "Segoe UI", Tahoma, sans-serif;
-      --shadow-ring: 0 1px 2px rgba(15, 23, 42, 0.04), 0 0 0 1px rgba(15, 23, 42, 0.03);
+      --color-primary-soft:var(--color-accent-soft);
+      --color-accent:var(--color-primary);
+      --color-border-subtle:var(--color-border);
+      --color-gate-ready-bg:var(--status-optimal-bg);
+      --color-gate-ready-fg:var(--status-optimal-fg);
+      --color-gate-ready-border:var(--color-border);
+      --color-gate-hold-bg:var(--status-watch-bg);
+      --color-gate-hold-fg:var(--status-watch-fg);
+      --color-gate-hold-border:var(--color-border);
+      --radius-outer:var(--radius-card);
+      --radius-mid:12px;
+      --radius-inner:8px;
+      --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:20px;
+      --space-6:24px; --space-8:32px; --space-10:40px; --space-12:48px;
+      --font-sans:"Inter",system-ui,-apple-system,sans-serif;
+      --font-rtl:"Noto Naskh Arabic","Noto Sans Arabic","Amiri","Segoe UI",Tahoma,sans-serif;
+      --shadow-ring:0 1px 2px rgb(15 23 42 / .04),0 0 0 1px rgb(15 23 42 / .03);
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
