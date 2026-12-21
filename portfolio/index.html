@@ -183,9 +183,13 @@
     .workflow-step.approval::before { color: var(--color-primary-fg); }
     .quality-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); padding: 0; list-style: none; }
     .quality-list li { margin: 0; padding: var(--space-3) var(--space-4); border: 1px solid var(--color-border); border-radius: var(--radius-inner); background: var(--color-surface); }
-    .quality-list li::before { content: "✓"; margin-right: var(--space-2); color: var(--color-primary); font-weight: 900; }
+    .quality-list li::before { content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 var(--space-2) 1px 0; border: 2px solid var(--color-primary); border-radius: 50%; }
     .footnote { margin-top: var(--space-4); color: var(--color-muted); font-size: .86rem; }
     .contact-card h3 { margin-bottom: var(--space-4); }
+    .subsection { padding-block: 24px; border-bottom: 0; }
+    .subsection-last { padding-bottom: 0; border-bottom: 0; }
+    .spaced-heading { margin-top: 24px; }
+    .check-label { cursor: pointer; }
     .contact-detail { padding-block: var(--space-3); border-bottom: 1px solid var(--color-border); }
     .contact-detail:last-of-type { border-bottom: 0; }
     .contact-detail strong { display: block; margin-bottom: var(--space-1); }
@@ -458,7 +462,7 @@
         <p class="section-intro">Public health professional with more than <span class="numeric">10 years</span> of experience in Afghanistan, including nearly seven years as the former National Routine Immunization Monitoring and Evaluation Focal Point with the Ministry of Public Health / National EPI. Experience includes national and subnational monitoring, data verification, data quality improvement, supportive supervision, training, coordination, and corrective-action follow-up, with field monitoring, data verification, and supervisory exposure across all <span class="numeric">34 provinces</span>.</p>
         <p>Professional work has included routine immunization monitoring, contributions to national monitoring tools and processes, COVID-19 public awareness and vaccine rollout, polio campaign monitoring and accountability, and risk communication and health education.</p>
 
-        <div class="section" style="padding-block:24px;border-bottom:0" aria-labelledby="education-title">
+        <div class="subsection" aria-labelledby="education-title">
           <h3 id="education-title">Education and professional qualifications</h3>
           <div class="experience-grid">
             <article class="role-card">
@@ -607,7 +611,7 @@
           </article>
         </div>
         <p class="footnote">Compiled from documented CV training records; completion dates are displayed where explicitly archived.</p>
-        <div class="section" style="padding-bottom:0;border-bottom:0" aria-labelledby="languages-title">
+        <div class="subsection subsection-last" aria-labelledby="languages-title">
           <h3 id="languages-title">Working languages</h3>
           <div class="language-grid">
             <div class="language-item"><strong>English</strong><span>Professional Working Proficiency</span></div>
@@ -648,7 +652,7 @@
             </ol>
           </article>
         </div>
-        <h3 style="margin-top:24px">Quality bar</h3>
+        <h3 class="spaced-heading">Quality bar</h3>
         <ul class="quality-list">
           <li>Scientific and clinical claims supported by reliable references.</li>
           <li>Consistent medical terminology across English, Pashto, and Dari.</li>
