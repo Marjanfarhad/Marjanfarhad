@@ -88,3 +88,9 @@ Claims about outcomes or impact should be supported by appropriate data and a de
 ## Professional Independence and Disclaimer
 
 This profile describes my individual professional experience and areas of work. It does not represent an institutional endorsement, appointment, or representation by WHO, the Ministry of Public Health, National EPI, EMPHNET, or the University of the People.
+
+## Portfolio Management
+
+- [Portfolio control guide](PORTFOLIO_CONTROL_GUIDE.md) — how to update the website safely, monitor publishing, and roll back an incorrect change.
+- [Edit the website source](portfolio/index.html)
+- [Check deployment status](https://github.com/Marjanfarhad/Marjanfarhad/actions)
