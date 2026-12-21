@@ -58,6 +58,7 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;min-height:20px;ac
 @media(min-width:768px){.chrome-inner{flex-wrap:nowrap}.chrome-brand{flex:1}.chrome-tools{flex:0 0 auto}}
 @media(prefers-reduced-motion:no-preference){.chrome-back,.chrome-cta,.tool-btn{transition:background-color 150ms ease-out,border-color 150ms ease-out,transform 150ms ease-out}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{size:A4;margin:14mm}
 @media print{
  .subpage-chrome,.noprint,.tool-btn,.chrome-tools{display:none!important}
  body{background:#fff!important;color:var(--color-fg)!important}
