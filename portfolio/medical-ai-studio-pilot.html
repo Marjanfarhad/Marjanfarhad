@@ -122,7 +122,7 @@
   <div class="demo-banner" role="note">Emerging Pilot Concept · Illustrative Technical Demonstration · English / Pashto / Dari</div>
   <main id="main-content" class="container">
     <section class="hero" aria-labelledby="pilot-heading">
-      <span class="eyebrow">Medical AI Studio · Flagship Demonstration Pilot</span>
+      <span class="eyebrow">Emerging Pilot Concept · Medical AI Studio</span>
       <h1 id="pilot-heading">Routine Immunization, Polio &amp; Zero-Dose Children — Pilot Brief &amp; QA Checklist</h1>
       <p class="hero-lead">Pre-production specification and four-gate quality assurance instrument for a trilingual (Pashto, Dari, and English) animated health education demonstration supporting caregiver comprehension and timely vaccination follow-up.</p>
       <div class="meta-grid">
@@ -195,25 +195,34 @@
         <li><strong>Referral understanding:</strong> Who checks the child’s vaccination card or age to determine the appropriate catch-up dose?</li>
       </ul></div>
     </section>
+    <section class="section card" aria-labelledby="signoff-heading">
+      <h2 id="signoff-heading" class="section-title">Localization sign-off rubric — English, Pashto and Dari</h2>
+      <p class="section-sub">Print and complete one sign-off record per language before director approval.</p>
+      <div class="table-wrap"><table><thead><tr><th>Language</th><th>Required verification</th><th>Reviewer / date</th><th>Sign-off</th></tr></thead><tbody>
+        <tr><td><strong>English</strong></td><td>Clinical terminology, plain-language accuracy, narration, subtitle timing and meaning parity.</td><td></td><td></td></tr>
+        <tr><td><strong>Pashto</strong></td><td>Native-speaker review, culturally respectful phrasing, RTL Unicode, punctuation and subtitle legibility.</td><td></td><td></td></tr>
+        <tr><td><strong>Dari</strong></td><td>Native-speaker review, terminology consistency, RTL Unicode, punctuation and subtitle legibility.</td><td></td><td></td></tr>
+      </tbody></table></div>
+    </section>
     <section class="section card" aria-labelledby="qa-heading">
       <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;">
         <div><h2 id="qa-heading" class="section-title">6. Interactive Release-Gate QA Checklist</h2><p class="section-sub">Track pre-production and release-gate verification locally in your browser. Selections persist automatically on this device.</p></div>
         <button type="button" id="resetChecklistBtn" class="btn">Reset Checklist</button>
       </div>
       <div class="qa-status-bar" aria-live="polite">
-        <div class="qa-progress-wrap"><div class="qa-progress-header"><span>Verification Progress</span><span id="qaCountText" class="tabular">2 / 13 checkpoints cleared (15%)</span></div>
-          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="13" aria-valuenow="2" id="qaProgressBar"><div class="progress-fill" id="qaProgressFill" style="width:15.38%;"></div></div>
+        <div class="qa-progress-wrap"><div class="qa-progress-header"><span>Verification Progress</span><span id="qaCountText" class="tabular">2 / 14 checkpoints cleared (14%)</span></div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="14" aria-valuenow="2" id="qaProgressBar"><div class="progress-fill" id="qaProgressFill" style="width:14.29%;"></div></div>
         </div>
         <div id="releaseBadge" class="release-badge">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
           <span id="releaseBadgeText">Publishing Gate: HOLD (Pending All 4 Gates)</span>
         </div>
       </div>
       <div class="filter-tabs" role="tablist" aria-label="Filter QA checklist by release gate">
-        <button type="button" class="tab-btn" role="tab" aria-selected="true" data-filter="all">All Stages (13)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" data-filter="all">All Stages (14)</button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="pre">Pre-Production (2)</button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="gate1">Gate 1: Medical QA (3)</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="gate2">Gate 2: Language QA (3)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="gate2">Gate 2: Language QA (4)</button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="gate3">Gate 3: Visual QA (3)</button>
         <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="gate4">Gate 4: Director Approval (2)</button>
       </div>
@@ -238,14 +247,15 @@
         {id:"3",group:"gate1",label:"Verify zero-dose and catch-up eligibility framing against National EPI rules",sub:"Flag any Afghanistan-specific age cut-offs or catch-up intervals for current National EPI protocol confirmation.",defaultChecked:false},
         {id:"4",group:"gate1",label:"Confirm absence of fabricated clinical specifics or outcome promises",sub:"Remove invented vaccine dosages, unverified clinic names or phone numbers, self-diagnosis cues, or claims of absolute immunity.",defaultChecked:false},
         {id:"5",group:"gate1",label:"Obtain independent clinical/EPI technical review note",sub:"Keep author drafting separate from independent clinical or partner protocol validation.",defaultChecked:false},
-        {id:"6",group:"gate2",label:"Verify terminology consistency across Pashto, Dari, and English",sub:"Check standard terms for first dose, vaccination card, vaccinator, routine schedule, and polio drops across all scenes.",defaultChecked:false},
-        {id:"7",group:"gate2",label:"Complete native-speaker tone and cultural dignity check",sub:"Confirm Pashto and Dari phrasing is supportive, natural, and free of caregiver blame, stigma, or coercion.",defaultChecked:false},
-        {id:"8",group:"gate2",label:"Inspect RTL Unicode rendering and punctuation in subtitle files",sub:"Verify zero disconnected Arabic/Pashto/Dari glyphs, reversed numbers, or clipped line breaks.",defaultChecked:false},
-        {id:"9",group:"gate3",label:"Audit visual continuity, cultural attire, and clinical props",sub:"Check character age and wardrobe continuity across scenes and ensure immunization cards, cold-chain carriers, and clinic settings look authentic.",defaultChecked:false},
-        {id:"10",group:"gate3",label:"Test subtitle legibility and safe margins on a mobile screen",sub:"Verify contrast, font size, and bottom/side safe zones in both 16:9 landscape and 9:16 vertical crops.",defaultChecked:false},
-        {id:"11",group:"gate3",label:"Check narration loudness, clarity, and visual action sync",sub:"Confirm dialogue intelligibility on a phone speaker with background music mixed low enough not to mask speech.",defaultChecked:false},
-        {id:"12",group:"gate4",label:"Verify portfolio independence and pilot status labelling",sub:"Ensure metadata and end-slate omit unauthorized MoPH, WHO, UNICEF, or NGO logos and mark the video as a demonstration pilot.",defaultChecked:true},
-        {id:"13",group:"gate4",label:"Record version ID and Director Approval sign-off before publishing",sub:"Archive approved scripts, reference log, and master MP4/SRT files under version control prior to portfolio or partner release.",defaultChecked:true}
+        {id:"6",group:"gate2",label:"English language and narration review",sub:"Verify clinical terminology, plain-language accuracy, grammar, narration and subtitle timing.",defaultChecked:false},
+        {id:"7",group:"gate2",label:"Pashto native-speaker and RTL review",sub:"Confirm natural, respectful Pashto phrasing, Unicode shaping, punctuation and subtitle readability.",defaultChecked:false},
+        {id:"8",group:"gate2",label:"Dari native-speaker and RTL review",sub:"Confirm natural, respectful Dari phrasing, terminology, Unicode shaping and subtitle readability.",defaultChecked:false},
+        {id:"9",group:"gate2",label:"Cross-language terminology parity",sub:"Check equivalent meaning for first dose, vaccination card, vaccinator, routine schedule and polio drops.",defaultChecked:false},
+        {id:"10",group:"gate3",label:"Audit visual continuity, cultural attire, and clinical props",sub:"Check character age and wardrobe continuity across scenes and ensure immunization cards, cold-chain carriers, and clinic settings look authentic.",defaultChecked:false},
+        {id:"11",group:"gate3",label:"Test subtitle legibility and safe margins on a mobile screen",sub:"Verify contrast, font size, and bottom/side safe zones in both 16:9 landscape and 9:16 vertical crops.",defaultChecked:false},
+        {id:"12",group:"gate3",label:"Check narration loudness, clarity, and visual action sync",sub:"Confirm dialogue intelligibility on a phone speaker with background music mixed low enough not to mask speech.",defaultChecked:false},
+        {id:"13",group:"gate4",label:"Verify portfolio independence and pilot status labelling",sub:"Ensure metadata and end-slate omit unauthorized MoPH, WHO, UNICEF, or NGO logos and mark the video as a demonstration pilot.",defaultChecked:true},
+        {id:"14",group:"gate4",label:"Record version ID and Director Approval sign-off before publishing",sub:"Archive approved scripts, reference log, and master MP4/SRT files under version control prior to portfolio or partner release.",defaultChecked:true}
       ];
       var activeFilter="all", state=loadState();
       function loadState() {
