@@ -1,4 +1,4 @@
-# Dr. Farhad Marjan, MD
+# Farhad Marjan, MD, FETP, MPH
 
 ### Public Health & Routine Immunization Monitoring and Evaluation
 
@@ -52,7 +52,7 @@ My technical approach emphasizes clear audience definitions, evidence-informed m
 
 - **Doctor of Medicine (MD)** — Aryana University Faculty of Medicine | 2008–2014
 - **Master of Public Health (MPH)** — University of the People | In Progress; started 1 February 2026
-- **EMPHNET Mid-Level Field Epidemiology Training Program (FETP)** — Completed 2016–2017
+- **EMPHNET Mid-Level Field Epidemiology Training Program (FETP)** — Completed 2018–2019
 
 ## Languages
 
