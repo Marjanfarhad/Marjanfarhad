@@ -20,7 +20,7 @@
     .wrap{max-width:1080px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:700;color:#b9e3e5}
     h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.08;letter-spacing:-.04em;margin:.7rem 0 1rem}
     .lead{max-width:760px;font-size:1.15rem;color:#e5f0f4;margin:0}
-    .meta{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.6rem}.pill{border:1px solid #6f9bad;border-radius:99px;padding:.35rem .75rem;font-size:.88rem;color:#f0f7f9}
+    .meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.35rem}.pill{border:1px solid #6f9bad;border-radius:99px;padding:.28rem .62rem;font-size:.82rem;color:#f0f7f9}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.72rem 1.05rem;border-radius:9px;font-weight:700;text-decoration:none}.action-primary{background:#fff;color:#102a43}.action-secondary{border:1px solid #a9c8d4;color:#fff}.action:focus-visible{outline:3px solid #f4c76b;outline-offset:3px}
     nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
     nav .wrap{display:flex;gap:1.2rem;overflow:auto;padding:.85rem 1.25rem;white-space:nowrap}nav a{text-decoration:none;font-size:.9rem;font-weight:650;color:var(--navy)}
     main{padding:2rem 1.25rem 4rem}.section{padding:2rem 0;border-bottom:1px solid var(--line)}h2{font-size:1.55rem;letter-spacing:-.02em;color:var(--navy);margin:0 0 1rem}h3{font-size:1.05rem;margin:.1rem 0 .4rem;color:var(--navy)}
@@ -30,7 +30,7 @@
     ul{padding-left:1.2rem;margin:.45rem 0}.note{background:#edf5f7;border:1px solid #d5e7ec;border-radius:12px;padding:1rem 1.1rem;color:#294758}
     .taglist{display:flex;flex-wrap:wrap;gap:.55rem}.tag{background:#e8f0f4;border-radius:8px;padding:.35rem .65rem;font-size:.9rem;color:#25475b}
     footer{background:var(--navy);color:#dbe8ee;padding:2rem 1.25rem}footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}footer p{margin:0;font-size:.9rem}
-    @media(max-width:680px){header{padding:3.2rem 1.1rem 2.8rem}.grid{grid-template-columns:1fr}main{padding:1.2rem 1rem 3rem}nav .wrap{padding:.75rem 1rem;gap:1rem}.role{padding:.9rem}}
+    @media(max-width:680px){header{padding:2.5rem 1.1rem 2.1rem}.grid{grid-template-columns:1fr}main{padding:1.2rem 1rem 3rem}nav .wrap{padding:.75rem 1rem;gap:1rem}.role{padding:.9rem}.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.pill{font-size:.74rem;line-height:1.35;padding:.28rem .45rem;text-align:center}.actions{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}.action{font-size:.88rem;padding:.65rem .5rem;text-align:center}}
     @media print{nav{position:static}body{background:#fff;font-size:11pt}header{background:#fff;color:#111;padding:1rem 0;border-bottom:2px solid #333}.lead,.pill,.eyebrow{color:#333}.meta{display:none}main{padding:0}.card,.role{box-shadow:none;break-inside:avoid}a{color:#111;text-decoration:none}footer{background:#fff;color:#333;border-top:1px solid #aaa}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
@@ -41,7 +41,8 @@
     <div class="wrap">
       <div class="eyebrow">Independent Public Health Consultant</div>
       <h1>Dr. Farhad Marjan, MD</h1>
-      <p class="lead"><strong>Routine Immunization Monitoring &amp; Evaluation and Data Quality Specialist</strong><br>Public health programme monitoring, data verification, supportive supervision, performance analysis and health communication.</p>
+      <p class="lead"><strong>Routine Immunization M&amp;E &amp; Data Quality Specialist</strong><br>Public health programme monitoring, data verification, supportive supervision, performance analysis and multilingual health communication.</p>
+      <div class="actions"><a class="action action-primary" href="#consultancy">Request Consultation</a><a class="action action-secondary" href="#portfolio">View Technical Portfolio</a></div>
       <div class="meta"><span class="pill">10+ years of public health experience</span><span class="pill">Afghanistan · national and subnational experience</span><span class="pill">EMPHNET Mid-Level FETP · completed</span><span class="pill">MPH · in progress</span></div>
     </div>
   </header>
@@ -97,10 +98,15 @@
     </section>
 
     <section class="section" id="languages">
-      <h2>Languages</h2>
+      <h2>Languages and communication</h2>
       <div class="grid"><div class="card"><h3>Pashto</h3><p>Native</p></div><div class="card"><h3>Dari</h3><p>Fluent</p></div><div class="card"><h3>English</h3><p>Professional Working Proficiency</p></div><div class="card"><h3>Hindi</h3><p>Working knowledge</p></div></div>
     </section>
 
+    <section class="section" id="digital-health">
+      <h2>Emerging focus: Digital Health and AI</h2>
+      <p>Developing focus on digital health, AI-enabled health communication, and multilingual health information solutions. This is presented as an emerging area of professional development, not as a claim of established specialist credentials or independently validated programme results.</p>
+      <div class="taglist"><span class="tag">Digital health</span><span class="tag">AI-enabled health communication</span><span class="tag">Pashto, Dari and English content</span></div>
+    </section>
 
     <section class="section" id="portfolio">
       <h2>Professional portfolio and technical products</h2>
