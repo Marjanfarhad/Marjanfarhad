@@ -19,7 +19,7 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 p{max-width:72ch}
 button,input,select,textarea{font:inherit}
 button,select,input[type=checkbox],input[type=radio],label{cursor:pointer}
-:focus-visible{outline:var(--focus-ring);outline-offset:3px}
+:focus-visible{outline:3px solid var(--color-primary);outline-offset:3px;box-shadow:0 0 0 2px var(--color-surface)}
 .numeric,.metric,.metric-value,.kpi-value,.score,.date,time,td,th{font-variant-numeric:tabular-nums}
 .subpage-chrome{position:sticky;top:0;z-index:100;background:var(--color-surface);border-bottom:1px solid var(--color-border);box-shadow:0 1px 2px rgb(15 23 42 / .04)}
 .chrome-inner{width:min(100% - 28px,var(--container-width));margin-inline:auto;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0}
@@ -47,6 +47,7 @@ button,select,input[type=checkbox],input[type=radio],label{cursor:pointer}
 table{font-variant-numeric:tabular-nums}
 input,select,textarea{cursor:pointer;max-width:100%;min-height:44px;border:1px solid var(--color-border);border-radius:var(--radius-inner);padding:9px 11px;background:var(--color-surface);color:var(--color-fg)}
 input[type=checkbox],input[type=radio]{width:20px;height:20px;min-height:20px;accent-color:var(--color-primary)}
+@media(max-width:640px){:root{--color-border:#cbd5e1}}
 @media(max-width:767px){
  .chrome-inner{align-items:flex-start}
  .chrome-brand{width:100%;justify-content:space-between}
