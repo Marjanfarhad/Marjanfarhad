@@ -4,7 +4,7 @@
 
 Public health professional with **10+ years of experience in Afghanistan’s public health sector**, focused on routine immunization monitoring and evaluation, data quality, supportive supervision, programme monitoring, coordination, and capacity building.
 
-Former **National EPI Monitoring & Evaluation Focal Point, Ministry of Public Health / National EPI** (September 2019 – 12 July 2026), with field experience across all 34 provinces and many districts.
+Former **National EPI Monitoring & Evaluation Focal Point, Ministry of Public Health / National EPI** (September 2019 – 30 July 2026), with field experience across all 34 provinces and many districts.
 
 My work has included national and subnational immunization monitoring, data verification, performance follow-up, and contribution to monitoring tools and capacity-building activities.
 
@@ -15,7 +15,7 @@ My work has included national and subnational immunization monitoring, data veri
 ## Professional Experience
 
 - **National EPI Monitoring & Evaluation Focal Point**  
-  Ministry of Public Health / National EPI | September 2019 – 12 July 2026
+  Ministry of Public Health / National EPI | September 2019 – 30 July 2026
 
 - **National EPI Master Trainer**  
   September 2017 – August 2019
