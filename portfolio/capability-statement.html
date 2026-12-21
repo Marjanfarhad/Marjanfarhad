@@ -8,20 +8,20 @@
 @media(max-width:720px){.at-glance{grid-template-columns:repeat(2,minmax(0,1fr))}.service-grid,.contrib-grid,.facts{grid-template-columns:1fr}}
 @media print{
  @page{size:A4;margin:14mm}
- body{background:#fff!important;color:#111!important;font-size:10pt;line-height:1.35}
+ body{background:var(--color-surface)!important;color:var(--color-fg)!important;font-size:10pt;line-height:1.35}
  .subpage-chrome,.actions,.noprint{display:none!important}
  .brief{width:100%;margin:0}
  .masthead{padding:12px;border-radius:0}
  h1{font-size:23pt}.subtitle{font-size:12pt}
  .at-glance{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
- .glance-item,.service,.fact{padding:8px;border-color:#777}
+ .glance-item,.service,.fact{padding:8px;border-color:var(--color-border)}
  .brief-section{margin-top:12px}
  .brief-section h2{font-size:12pt}
  .service-grid,.contrib-grid{gap:7px}
  .service,.contrib,.fact,.glance-item{break-inside:avoid}
- .pill{border-color:#777;background:#fff;color:#111}
- a{color:#111;text-decoration:none}
- .notice{border-color:#777;background:#fff}
+ .pill{border-color:var(--color-border);background:var(--color-surface);color:var(--color-fg)}
+ a{color:var(--color-fg);text-decoration:none}
+ .notice{border-color:var(--color-border);background:var(--color-surface)}
 }
 </style></head>
 <body>
