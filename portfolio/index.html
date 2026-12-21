@@ -28,9 +28,10 @@
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.2rem;box-shadow:0 5px 18px rgba(16,42,67,.04)}
     .card p:last-child{margin-bottom:0}.date{font-size:.87rem;color:var(--muted);font-weight:650}.timeline{display:grid;gap:1rem}.role{background:#fff;border-left:4px solid var(--blue);border-radius:0 12px 12px 0;padding:1rem 1.2rem;box-shadow:0 4px 14px rgba(16,42,67,.035)}
     ul{padding-left:1.2rem;margin:.45rem 0}.note{background:#edf5f7;border:1px solid #d5e7ec;border-radius:12px;padding:1rem 1.1rem;color:#294758}
+    .workflow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:.75rem 0 1rem}.stage{background:#e8f0f4;border:1px solid var(--line);border-radius:9px;padding:.65rem .7rem;font-size:.88rem;font-weight:650;color:var(--navy)}.stage.qa{background:#fff5e5;border-color:#e8c98f}.stage.approval{background:#e5f3ed;border-color:#b9d8c8}
     .taglist{display:flex;flex-wrap:wrap;gap:.55rem}.tag{background:#e8f0f4;border-radius:8px;padding:.35rem .65rem;font-size:.9rem;color:#25475b}
     footer{background:var(--navy);color:#dbe8ee;padding:2rem 1.25rem}footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}footer p{margin:0;font-size:.9rem}
-    @media(max-width:680px){header{padding:2.5rem 1.1rem 2.1rem}.grid{grid-template-columns:1fr}main{padding:1.2rem 1rem 3rem}nav .wrap{padding:.75rem 1rem;gap:1rem}.role{padding:.9rem}.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.pill{font-size:.74rem;line-height:1.35;padding:.28rem .45rem;text-align:center}.actions{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}.action{font-size:.88rem;padding:.65rem .5rem;text-align:center}}
+    @media(max-width:680px){.workflow{grid-template-columns:repeat(2,minmax(0,1fr))}header{padding:2.5rem 1.1rem 2.1rem}.grid{grid-template-columns:1fr}main{padding:1.2rem 1rem 3rem}nav .wrap{padding:.75rem 1rem;gap:1rem}.role{padding:.9rem}.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}.pill{font-size:.74rem;line-height:1.35;padding:.28rem .45rem;text-align:center}.actions{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}.action{font-size:.88rem;padding:.65rem .5rem;text-align:center}}
     @media print{nav{position:static}body{background:#fff;font-size:11pt}header{background:#fff;color:#111;padding:1rem 0;border-bottom:2px solid #333}.lead,.pill,.eyebrow{color:#333}.meta{display:none}main{padding:0}.card,.role{box-shadow:none;break-inside:avoid}a{color:#111;text-decoration:none}footer{background:#fff;color:#333;border-top:1px solid #aaa}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
@@ -47,7 +48,7 @@
     </div>
   </header>
   <nav aria-label="Main navigation"><div class="wrap">
-    <a href="#profile">Profile</a><a href="#expertise">Expertise</a><a href="#portfolio">Portfolio</a><a href="#consultancy">Consultancy</a>
+    <a href="#profile">Profile</a><a href="#expertise">Expertise</a><a href="#studio">Medical AI Studio</a><a href="#portfolio">Portfolio</a><a href="#consultancy">Consultancy</a>
   </div></nav>
   <main id="main" class="wrap">
     <section id="profile" class="section">
@@ -102,10 +103,32 @@
       <div class="grid"><div class="card"><h3>Pashto</h3><p>Native</p></div><div class="card"><h3>Dari</h3><p>Fluent</p></div><div class="card"><h3>English</h3><p>Professional Working Proficiency</p></div><div class="card"><h3>Hindi</h3><p>Working knowledge</p></div></div>
     </section>
 
-    <section class="section" id="digital-health">
-      <h2>Emerging focus: Digital Health and AI</h2>
-      <p>Developing focus on digital health, AI-enabled health communication, and multilingual health information solutions. This is presented as an emerging area of professional development, not as a claim of established specialist credentials or independently validated programme results.</p>
-      <div class="taglist"><span class="tag">Digital health</span><span class="tag">AI-enabled health communication</span><span class="tag">Pashto, Dari and English content</span></div>
+    <section class="section" id="studio">
+      <div class="eyebrow" style="color:var(--blue)">Emerging focus: Digital Health and AI</div>
+      <h2>Medical AI Studio</h2>
+      <p class="intro">An AI-assisted studio under development for medical education, health communication and video content in English, Pashto and Dari. This is an emerging line of work, not an established specialist credential, a record of awarded contracts, or an independently validated programme result.</p>
+      <div class="grid">
+        <article class="card"><h3>Evidence and scripts</h3><p>Research and evidence verification, medical scripts and educational content. Clinical claims require reliable references and review against applicable health guidance.</p></article>
+        <article class="card"><h3>Production workflow</h3><p>Developing an AI-assisted workflow for medical animation, educational video and social-media formats. Production capability remains subject to pilot testing and quality approval.</p></article>
+        <article class="card"><h3>Localization</h3><p>English, Pashto and Dari versions with consistent medical terminology, clear narration and readable subtitles.</p></article>
+        <article class="card"><h3>Workflow automation</h3><p>Repeatable production steps with documented quality checks, version control and director approval before release.</p></article>
+      </div>
+      <h3 style="margin-top:1.2rem">End-to-end production workflow</h3>
+      <div class="workflow" aria-label="Research, content development, production, medical quality assurance, language quality assurance, visual quality assurance, director approval and publishing">
+        <div class="stage">1. Research</div><div class="stage">2. Content development</div><div class="stage">3. Production</div>
+        <div class="stage qa">4. Medical QA</div><div class="stage qa">5. Language QA</div><div class="stage qa">6. Visual QA</div>
+        <div class="stage approval">7. Director approval</div><div class="stage">8. Publishing</div>
+      </div>
+      <p class="note"><strong>Four release gates:</strong> Medical QA, Language QA, Visual QA and Director Approval. Publishing follows approval; it is not an automatic step.</p>
+      <h3>Quality bar</h3>
+      <ul>
+        <li>Scientific and clinical accuracy supported by reliable references.</li>
+        <li>Consistent medical terminology across English, Pashto and Dari.</li>
+        <li>Clear narration and subtitles readable on mobile screens.</li>
+        <li>No fabricated medical claims or unsupported health promises.</li>
+        <li>Alignment with applicable national health protocols and referral guidance.</li>
+      </ul>
+      <div class="note"><strong>Flagship demonstration pilot:</strong> routine immunization, polio and zero-dose children. This is a sample pilot concept, not evidence of a previously awarded contract or independently validated programme result.</div>
     </section>
 
     <section class="section" id="portfolio">
@@ -122,7 +145,7 @@
     <section class="section" id="consultancy">
       <h2>Consultancy services</h2>
       <p>These are proposed individual consultancy services within the scope of the experience described above. They are not claims of previously awarded contracts or independently delivered assignments.</p>
-      <ul><li>Routine immunization performance monitoring, indicator review and data-quality assessment.</li><li>Supportive supervision checklists, structured findings and corrective-action tracking.</li><li>Monitoring tool adaptation, data verification protocols and reporting templates.</li><li>Training content and capacity-building support for immunization monitoring teams.</li><li>RCCE and health communication monitoring frameworks, with clear separation of outputs, exposure, comprehension and outcome measures.</li><li>Programme performance summaries, indicator reference sheets and evidence-based reporting.</li></ul>
+      <ul><li>Routine immunization performance monitoring, indicator review and data-quality assessment.</li><li>Supportive supervision checklists, structured findings and corrective-action tracking.</li><li>Monitoring tool adaptation, data verification protocols and reporting templates.</li><li>Training content and capacity-building support for immunization monitoring teams.</li><li>RCCE and health communication monitoring frameworks, with clear separation of outputs, exposure, comprehension and outcome measures.</li><li>Programme performance summaries, indicator reference sheets and evidence-based reporting.</li><li>Multilingual medical education and video content through the emerging Medical AI Studio workflow.</li></ul>
     </section>
 
     <section id="standards" class="section">
