@@ -29,7 +29,9 @@ jobs:
           test -s portfolio/index.html
           grep -q '<!doctype html>' portfolio/index.html
           grep -q 'name="viewport"' portfolio/index.html
-          grep -q '<h2>About</h2>' portfolio/index.html
+          grep -q 'id="about"' portfolio/index.html
+          grep -q 'id="contact"' portfolio/index.html
+          grep -q 'capability-statement.pdf' portfolio/index.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
