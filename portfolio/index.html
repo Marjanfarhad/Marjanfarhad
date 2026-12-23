@@ -1,28 +1,29 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Farhad Marjan, MD, FETP, MPH — independent public health consultant focused on routine immunization monitoring and evaluation, data quality, supportive supervision, and health communication.">
-  <meta name="robots" content="index,follow">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Farhad Marjan, MD, FETP, MPH | Public Health M&E and Technical Advisory">
-  <meta property="og:description" content="Public health programme monitoring, routine immunization M&E, data quality, supportive supervision, and multilingual health communication.">
-  <meta property="og:url" content="https://marjanfarhad.github.io/Marjanfarhad/">
-  <meta name="theme-color" content="#0b5f58">
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/186226072?v=4&amp;s=512">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Farhad Marjan, MD, FETP, MPH | Public Health M&amp;E and Technical Advisory">
-  <meta name="twitter:description" content="Routine immunization M&amp;E, data quality assurance, supportive supervision and multilingual health communication.">
-  <link rel="icon" href="https://avatars.githubusercontent.com/u/186226072?v=4&amp;s=64">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Farhad Marjan, MD, FETP, MPH — independent public health consultant focused on routine immunization monitoring and evaluation, data quality, supportive supervision, and health communication." name="description"/>
+<meta content="index,follow" name="robots"/>
+<meta content="website" property="og:type"/>
+<meta content="Farhad Marjan, MD, FETP, MPH | Public Health M&amp;E and Technical Advisory" property="og:title"/>
+<meta content="Public health programme monitoring, routine immunization M&amp;E, data quality, supportive supervision, and multilingual health communication." property="og:description"/>
+<meta content="https://marjanfarhad.github.io/Marjanfarhad/" property="og:url"/>
+<meta content="#0b5f58" name="theme-color"/>
+<meta content="https://avatars.githubusercontent.com/u/186226072?v=4&amp;s=512" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Farhad Marjan, MD, FETP, MPH | Public Health M&amp;E and Technical Advisory" name="twitter:title"/>
+<meta content="Routine immunization M&amp;E, data quality assurance, supportive supervision and multilingual health communication." name="twitter:description"/>
+<link href="https://avatars.githubusercontent.com/u/186226072?v=4&amp;s=64" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Farhad Marjan","jobTitle":"Independent Public Health Consultant","url":"https://marjanfarhad.github.io/Marjanfarhad/","image":"https://avatars.githubusercontent.com/u/186226072?v=4&s=512","email":"mailto:farhadmarjan00@gmail.com","knowsAbout":["Routine Immunization Monitoring and Evaluation","Data Quality Assurance","Supportive Supervision","DHIS-2","RCCE and SBC Measurement","Risk Communication"],"knowsLanguage":["English","Pashto","Dari"],"alumniOf":["Aryana University","EMPHNET FETP"]}
   </script>
-  <title>Farhad Marjan, MD, FETP, MPH | Public Health M&amp;E and Technical Advisory</title>
-  <style>
+<title>Farhad Marjan, MD, FETP, MPH | Public Health M&amp;E and Technical Advisory</title>
+<style>
     :root {
       --color-bg: #f8fafc;
       --color-surface: #ffffff;
@@ -344,548 +345,555 @@
     #to-top:hover{ background:var(--color-primary-hover); }
     @media(prefers-reduced-motion:reduce){ body.anim-ready .reveal{ opacity:1; transform:none; transition:none; } .availability .dot{ animation:none; } }
     @media print{ #progress-bar,#to-top,.profile-card{ display:none !important; } .hero-grid{ display:block; } }
-  </style>
-</head>
+  
+    /* Language toggle + RTL */
+    .lang-toggle{ display:inline-flex; gap:2px; padding:3px; border:1px solid var(--color-border); border-radius:9999px; background:var(--color-surface); box-shadow:0 2px 10px rgb(0 0 0/.08); }
+    .hero .lang-toggle{ background:rgb(255 255 255/.12); border-color:rgb(255 255 255/.4); }
+    .lang-toggle button{ border:0; background:transparent; color:var(--color-fg); padding:7px 16px; border-radius:9999px; font-weight:700; font-size:.85rem; cursor:pointer; font-family:inherit; }
+    .hero .lang-toggle button{ color:#fff; }
+    .lang-toggle button.active{ background:var(--color-primary); color:#fff; }
+    .lang-toggle button:focus-visible{ outline:3px solid var(--color-primary); outline-offset:2px; }
+    .lang-row{ display:flex; justify-content:flex-end; margin-bottom:var(--space-4); }
+    .nav-panel .lang-toggle{ margin-inline-start:auto; }
+    [dir="rtl"] body, [dir="rtl"] .button, [dir="rtl"] button, [dir="rtl"] input, [dir="rtl"] select, [dir="rtl"] textarea{ font-family:"Noto Naskh Arabic","Inter",system-ui,sans-serif; }
+    [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4{ font-family:"Noto Naskh Arabic","Sora","Inter",sans-serif; letter-spacing:0; line-height:1.5; }
+    [dir="rtl"] .numeric, [dir="rtl"] time, [dir="rtl"] .metric-value, [dir="rtl"] .date{ direction:ltr; unicode-bidi:embed; }
+    [dir="rtl"] .hero h1{ letter-spacing:0; }
+    @media(max-width:767px){ .nav-panel .lang-toggle{ align-self:flex-start; } }
+</style>
+<script>try{var l=localStorage.getItem('fm-lang');if(l&&l!=='en'){document.documentElement.lang=l;document.documentElement.dir='rtl';}}catch(e){}</script></head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <div id="progress-bar" aria-hidden="true"></div>
-  <header class="hero" id="top">
-    <div class="container">
-     <div class="hero-grid">
-      <div class="reveal">
-      <p class="eyebrow">Independent Public Health Consultant</p>
-      <p class="availability"><span class="dot"></span> Available for remote STTA &amp; hybrid assignments · EN / Pashto / Dari</p>
-      <h1>Farhad Marjan, MD, FETP, MPH</h1>
-      <p class="hero-lead"><strong>Routine Immunization Monitoring, Evaluation &amp; Data Quality</strong><br>
-        Public health programme monitoring, data verification, supportive supervision, performance analysis, and multilingual health communication.</p>
-      <div class="hero-actions" aria-label="Primary actions">
-        <div class="hero-primary-actions">
-          <a class="button button-primary" href="#contact">Request Consultation</a>
-          <a class="button button-hero-secondary" href="#portfolio">Portfolio</a>
-        </div>
-        <div class="hero-resource-actions" aria-label="Capability statement resources">
-          <a class="button button-resource" href="capability-statement.pdf">Capability Statement · PDF ↓</a>
-          <a class="button button-resource" href="capability-statement.html">Print version ↓</a>
-        </div>
-      </div>
-      </div>
-      <aside class="profile-card reveal" aria-label="Professional profile">
-        <img src="https://avatars.githubusercontent.com/u/186226072?v=4&amp;s=512" alt="Portrait of Farhad Marjan" width="512" height="522" loading="eager">
-        <h2>Farhad Marjan</h2>
-        <p class="profile-role">MD · FETP · Independent Public Health Consultant</p>
-        <dl class="profile-meta">
-          <div><dt>Focus</dt><dd>Immunization M&amp;E · DQA</dd></div>
-          <div><dt>Scope</dt><dd>34 provinces · Remote LMIC / EMRO</dd></div>
-          <div><dt>Languages</dt><dd>English · Pashto · Dari</dd></div>
-          <div><dt>Delivery</dt><dd>Remote · Hybrid · In-country</dd></div>
-        </dl>
-        <a class="button button-primary" href="#contact">Request Consultation</a>
-      </aside>
-     </div>
-      <div class="trust-strip" aria-label="Professional background">
-        <strong>Background</strong>
-        <span>Ministry of Public Health / National EPI</span>
-        <span>WHO (APW)</span>
-        <span>National Emergency Operations Centre</span>
-        <span>EMPHNET FETP</span>
-      </div>
-      <div class="credential-grid" aria-label="Key professional highlights">
-        <div class="credential"><span class="metric-value numeric">10+ years</span><span class="metric-label">Public health experience</span></div>
-        <div class="credential"><span class="metric-value numeric">34 provinces</span><span class="metric-label">Field monitoring and supervisory exposure</span></div>
-        <div class="credential"><span class="metric-value numeric">2019–2026</span><span class="metric-label">Former National Routine Immunization M&amp;E Focal Point</span></div>
-      </div>
-    </div>
-  </header>
-
-  <nav class="site-nav" aria-label="Main navigation">
-    <div class="container nav-inner">
-      <a class="brand" href="#top">Farhad Marjan</a>
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="nav-panel" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
-          <path d="M4 7h16M4 12h16M4 17h16"></path>
-        </svg>
-      </button>
-      <div class="nav-panel" id="nav-panel">
-        <div class="nav-links">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#portfolio">Portfolio</a>
-          <a href="#experience">Experience</a>
-          <a href="#studio">Medical AI Studio</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <a class="button button-solid nav-cta" href="#contact">Request Consultation</a>
-      </div>
-    </div>
-  </nav>
-
-  <main id="main">
-    <section class="reveal readiness" aria-labelledby="readiness-title">
-      <div class="container">
-        <p class="eyebrow">Engagement &amp; technical readiness</p>
-        <h2 id="readiness-title">Technical support modalities and delivery context</h2>
-        <div class="readiness-grid">
-          <article class="readiness-card">
-            <h3>Engagement modalities</h3>
-            <ul>
-              <li>Short-Term Technical Assistance (STTA)</li>
-              <li>Remote M&amp;E and desk reviews</li>
-              <li>DQA and supervision tool design</li>
-              <li>Hybrid advisory and capacity building</li>
-            </ul>
-          </article>
-          <article class="readiness-card">
-            <h3>Systems and technical stack</h3>
-            <div class="pill-list">
-              <span class="pill">DHIS-2 Training of Trainers (ToT)</span>
-              <span class="pill">ACASUS Supervisory Tools</span>
-              <span class="pill">DQIP</span>
-              <span class="pill">RI Microplanning</span>
-              <span class="pill">RCCE / SBC Results Frameworks</span>
-            </div>
-          </article>
-          <article class="readiness-card">
-            <h3>Geographic and programme scope</h3>
-            <p>Afghanistan: national and <span class="numeric">34-province</span> subnational programme context. Remote technical support scope for LMIC and EMRO public health and immunization programmes.</p>
-          </article>
-          <article class="readiness-card">
-            <h3>Trilingual delivery</h3>
-            <ul>
-              <li>English — Professional Working Proficiency</li>
-              <li>Pashto — Native</li>
-              <li>Dari — Fluent</li>
-              <li>Hindi — Working Knowledge</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="reveal section" id="services" aria-labelledby="services-title">
-      <div class="container">
-        <p class="eyebrow">Consultancy services</p>
-        <h2 id="services-title">Four technical service pillars</h2>
-        <p class="section-intro">Proposed individual consultancy services aligned with the documented roles, responsibilities, and experience summarized in this portfolio.</p>
-        <div class="service-grid">
-          <article class="card">
-            <p class="scope-label">Pillar 1</p>
-            <h3>Routine Immunization M&amp;E &amp; Microplanning</h3>
-            <p>Performance monitoring, indicator interpretation, microplan review, implementation follow-up, and evidence-informed programme review.</p>
-            <h4>Typical deliverables</h4>
-            <div class="deliverables"><span class="deliverable">Indicator Reference Sheets</span><span class="deliverable">Programme Performance Reviews</span><span class="deliverable">Microplan Revision Templates</span></div>
-          </article>
-          <article class="card">
-            <p class="scope-label">Pillar 2</p>
-            <h3>Data Quality Assurance &amp; Supervisory Systems</h3>
-            <p>Data verification methods, supervisory checklists, evidence documentation, and structured corrective-action follow-up.</p>
-            <h4>Typical deliverables</h4>
-            <div class="deliverables"><span class="deliverable">DQA Checklists</span><span class="deliverable">Data Verification Protocols</span><span class="deliverable">Supportive Supervision Frameworks</span><span class="deliverable">Corrective-Action Trackers</span></div>
-          </article>
-          <article class="card">
-            <p class="scope-label">Pillar 3</p>
-            <h3>RCCE &amp; Health Communication Measurement</h3>
-            <p>Results-chain design and monitoring approaches that distinguish communication outputs and exposure from comprehension, determinants, outcomes, and impact.</p>
-            <h4>Typical deliverables</h4>
-            <div class="deliverables"><span class="deliverable">RCCE/SBC Results Chains</span><span class="deliverable">Output-to-Outcome Indicator Matrices</span><span class="deliverable">Monitoring &amp; Evaluation Plans</span></div>
-          </article>
-          <article class="card">
-            <p class="scope-label">Pillar 4</p>
-            <h3>Multilingual Health Education &amp; Medical AI Content</h3>
-            <p>Evidence-checked educational content and controlled English, Pashto, and Dari pilot production with defined quality review.</p>
-            <h4>Typical deliverables</h4>
-            <div class="deliverables"><span class="deliverable">Evidence-Verified Medical Scripts</span><span class="deliverable">EN / PS / FA Educational Video Pilots</span><span class="deliverable">4-Gate QA Review Workflows</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="reveal section" id="portfolio" aria-labelledby="portfolio-title">
-      <div class="container">
-        <p class="eyebrow">Professional portfolio</p>
-        <h2 id="portfolio-title">Technical products and public-use frameworks</h2>
-        <p class="section-intro">Three practical products demonstrate indicator logic, data-quality review, and supportive supervision. Dashboard content uses synthetic data; the tools are illustrative public-use frameworks.</p>
-        <div class="product-grid">
-          <article class="card">
-            <p class="scope-label">Synthetic-data demonstration</p>
-            <h3>Synthetic RI Performance Dashboard</h3>
-            <p>Interactive demonstration of core immunization indicators, trend review, and programme questions using synthetic data only. It is not an Afghanistan programme dataset or a historical performance result.</p>
-            <p><a href="products/ri-performance-dashboard.html">Explore the synthetic dashboard →</a></p>
-          </article>
-          <article class="card">
-            <p class="scope-label">Illustrative public-use framework</p>
-            <h3>DQA Toolkit</h3>
-            <p>Illustrative checklist covering completeness, timeliness, consistency, source verification, documentation, and corrective-action tracking. It is not presented as an official ACASUS instrument.</p>
-            <p><a href="products/data-quality-toolkit.html">View the DQA toolkit →</a></p>
-          </article>
-          <article class="card">
-            <p class="scope-label">Illustrative public-use framework</p>
-            <h3>Supportive Supervision Framework</h3>
-            <p>Demonstration template for structured observation, evidence-based findings, joint problem-solving, action ownership, and follow-up.</p>
-            <p><a href="products/supportive-supervision-framework.html">View the supervision framework →</a></p>
-          </article>
-        </div>
-        <p class="footnote">Confidentiality: public examples use synthetic data or illustrative templates. Internal programme records, identifiable information, and restricted institutional materials are not published.</p>
-      </div>
-    </section>
-
-    <section class="reveal section" id="contributions" aria-labelledby="contributions-title">
-      <div class="container">
-        <p class="eyebrow">National programme contributions</p>
-        <h2 id="contributions-title">Three major national public health contributions</h2>
-        <p class="section-intro">Selected contributions across national routine immunization planning, programme monitoring and data quality, and the COVID-19 response. The descriptions distinguish individual responsibilities and team contributions from programme-wide results.</p>
-        <div class="grid-2">
-          <article class="card programme-card">
-            <span class="date numeric">National EPI contribution · 2019–2026</span>
-            <h3>National routine immunization microplanning</h3>
-            <p>Contributed as a member of Afghanistan's National EPI team to routine immunization microplanning and its subsequent review process. Available contemporaneous records document technical, training-support, field-coordination and revision-planning contributions.</p>
-            <ul>
-              <li>Submitted technical review input to the national microplanning concept note, SOP, data-collection forms and format descriptions (2019).</li>
-              <li>Contributed to provincial training preparation and support; 2021 workshop materials list a facilitation role, while 2022 records document field-mission assignments and participation in a provincial training report.</li>
-              <li>Supported revision-cycle coordination through workshop schedule and budget review, provincial technical communication and follow-up (2024).</li>
-              <li>Was included in National EPI coordination for the national microplan review and verification process (2026).</li>
-            </ul>
-            <p><strong>Demonstrated capability:</strong> technical review of immunization planning tools, provincial capacity support, operational coordination, and evidence-informed programme review.</p>
-            <p class="footnote">These activities were part of a wider National EPI and partner programme. This summary does not imply sole leadership or independently claim completion of every provincial activity by the individual.</p>
-          </article>
-          <article class="card programme-card">
-            <span class="date">National EPI · September 2019 – 30 July 2026</span>
-            <h3>National EPI monitoring, evaluation and data quality</h3>
-            <p>As National Routine Immunization Monitoring &amp; Evaluation Focal Point, supported national and subnational monitoring, data verification, data quality review, and performance follow-up.</p>
-            <ul>
-              <li>Contributed as a senior member of the National EPI M&amp;E team to monitoring processes and ACASUS-related tools.</li>
-              <li>Worked with provincial and district teams and health-provider NGOs on data accuracy, reporting review, and follow-up.</li>
-              <li>Supported training and capacity strengthening for provincial supervisors and health-provider personnel.</li>
-              <li>Undertook field monitoring, data verification, and supervisory work across all <span class="numeric">34 provinces</span>.</li>
-            </ul>
-            <p><strong>Demonstrated capability:</strong> M&amp;E system support, data quality assurance, performance analysis, technical coordination, and capacity building.</p>
-          </article>
-          <article class="card programme-card">
-            <span class="date">COVID-19 response · national operational and advisory contribution</span>
-            <h3>COVID-19 response and public health communication</h3>
-            <p>Contributed from the early response phase through public awareness, initial vaccination policy and strategy work, and operational rollout and monitoring.</p>
-            <ul>
-              <li>Participated in public awareness and health communication activities during the response.</li>
-              <li>Contributed as an operational-team member to early COVID-19 vaccination policy, strategy, and rollout processes.</li>
-              <li>Supported monitoring and evaluation of vaccine implementation and national-level technical discussions.</li>
-            </ul>
-            <p><strong>Demonstrated capability:</strong> emergency-response coordination, risk communication, programme implementation support, and monitoring of vaccination activities.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="reveal section" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <p class="eyebrow">Professional profile</p>
-        <h2 id="about-title">About</h2>
-        <p class="section-intro">Public health professional with more than <span class="numeric">10 years</span> of experience in Afghanistan, including nearly seven years as the former National Routine Immunization Monitoring and Evaluation Focal Point with the Ministry of Public Health / National EPI. Experience includes national and subnational monitoring, data verification, data quality improvement, supportive supervision, training, coordination, and corrective-action follow-up, with field monitoring, data verification, and supervisory exposure across all <span class="numeric">34 provinces</span>.</p>
-        <p>Professional work has included routine immunization monitoring, contributions to national monitoring tools and processes, COVID-19 public awareness and vaccine rollout, polio campaign monitoring and accountability, and risk communication and health education.</p>
-
-        <div class="subsection" aria-labelledby="education-title">
-          <h3 id="education-title">Education and professional qualifications</h3>
-          <div class="experience-grid">
-            <article class="role-card">
-              <span class="date">In progress · started 1 February 2026</span>
-              <h3>Master of Public Health (MPH), University of the People (UoPeople)</h3>
-              <p>Graduate programme currently in progress.</p>
-            </article>
-            <article class="role-card">
-              <span class="date numeric">2008–2014</span>
-              <h3>Doctor of Medicine (MD), Aryana University, Faculty of Medicine</h3>
-            </article>
-            <article class="role-card">
-              <span class="date numeric">2018–2019 · completed</span>
-              <h3>Mid-Level Field Epidemiology Training Program (FETP), EMPHNET</h3>
-            </article>
-            <article class="role-card">
-              <span class="date numeric">2014–2016</span>
-              <h3>Volunteer clinical training in Hematology, Jamhoriat Super-Specialty Hospital</h3>
-              <p>Clinical training experience; not a specialist qualification.</p>
-            </article>
-            <article class="role-card">
-              <span class="date numeric">2014–2015</span>
-              <h3>Diploma of English Language, MARS Center</h3>
-            </article>
-          </div>
-        </div>
-
-        <div id="experience" aria-labelledby="experience-title">
-          <p class="eyebrow">Chronological record</p>
-          <h3 id="experience-title">Professional experience</h3>
-          <div class="experience-grid">
-            <article class="role-card">
-              <span class="date numeric">September 2019 – 30 July 2026</span>
-              <h3>National Routine Immunization Monitoring &amp; Evaluation Focal Point</h3>
-              <p>Ministry of Public Health / National Expanded Programme on Immunization (EPI)</p>
-              <ul>
-                <li>Supported national routine immunization monitoring, data verification, data quality review, supportive supervision, and corrective-action follow-up.</li>
-                <li>Served as a senior member of the team implementing nationwide routine immunization microplanning across all <span class="numeric">34 provinces</span>, with contributions to two subsequent revision rounds.</li>
-                <li>Worked with provincial and district-level teams and health-provider NGOs across Afghanistan.</li>
-                <li>Contributed as a member of the National EPI M&amp;E team to development and implementation of ACASUS monitoring tools and related processes.</li>
-                <li>Supported training and capacity strengthening for provincial supervisors and health-provider personnel.</li>
-              </ul>
-            </article>
-            <article class="role-card">
-              <span class="date numeric">September 2017 – August 2019</span>
-              <h3>National EPI Master Trainer</h3>
-              <p>National Expanded Programme on Immunization</p>
-              <p>Supported training and capacity-building activities for immunization personnel and programme teams.</p>
-            </article>
-            <article class="role-card">
-              <span class="date numeric">September 2016 – September 2017</span>
-              <h3>Monitoring &amp; Accountability Supervisor</h3>
-              <p>National Emergency Operations Centre (NEOC)</p>
-              <p>Contributed to monitoring and accountability activities, including campaign-related monitoring and follow-up.</p>
-            </article>
-            <article class="role-card">
-              <span class="date numeric">August 2015 – June 2016</span>
-              <h3>Risk Communication Coordinator (WHO APW)</h3>
-              <p>Health Promotion Department, Ministry of Public Health</p>
-              <p>Supported risk communication and health education activities, including public-facing information materials and engagement with relevant stakeholders.</p>
-            </article>
-            <article class="role-card">
-              <span class="date numeric">2014–2015</span>
-              <h3>Health Communication Officer</h3>
-              <p>SHRDO</p>
-              <p>Health communication role.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="reveal section" id="competencies" aria-labelledby="competencies-title">
-      <div class="container">
-        <p class="eyebrow">Technical competencies</p>
-        <h2 id="competencies-title">Core competencies and RCCE / SBC measurement</h2>
-        <div class="grid-2">
-          <article class="card">
-            <h3>Immunization programme M&amp;E</h3>
-            <p>Routine immunization performance monitoring, microplanning review, indicator interpretation, data verification, and corrective-action follow-up.</p>
-          </article>
-          <article class="card">
-            <h3>Data quality and supervisory systems</h3>
-            <p>Data-quality review, ACASUS monitoring-tool contribution, field monitoring, supportive supervision, and evidence documentation.</p>
-          </article>
-          <article class="card">
-            <h3>Campaign monitoring and accountability</h3>
-            <p>Polio campaign monitoring, accountability documentation, field follow-up, and communication of findings through programme channels.</p>
-          </article>
-          <article class="card">
-            <h3>Risk communication and health education</h3>
-            <p>WHO APW experience in the MoPH Health Promotion Department, with public-facing health information and stakeholder engagement.</p>
-          </article>
-        </div>
-        <div class="callout">
-          <h3>RCCE and SBC: related, distinct measurement domains</h3>
-          <p>Risk Communication and Community Engagement (RCCE) and Social and Behaviour Change (SBC) are related but are not interchangeable. Communication activity counts, material distribution, media spots, and estimated reach are outputs or exposure measures; they do not, by themselves, demonstrate comprehension, behaviour change, service uptake, or health impact.</p>
-          <div class="chain" aria-label="Results measurement chain">
-            <span class="chain-step">Activities / outputs</span><span class="chain-arrow" aria-hidden="true">→</span>
-            <span class="chain-step">Exposure</span><span class="chain-arrow" aria-hidden="true">→</span>
-            <span class="chain-step">Comprehension</span><span class="chain-arrow" aria-hidden="true">→</span>
-            <span class="chain-step">Determinants</span><span class="chain-arrow" aria-hidden="true">→</span>
-            <span class="chain-step">Behaviour / service outcomes</span><span class="chain-arrow" aria-hidden="true">→</span>
-            <span class="chain-step">Health impact</span>
-          </div>
-          <p>Measurement plans should define audience segments, indicators, numerator and denominator, disaggregation, data sources, baselines and targets, quality assurance, ethical safeguards, and how findings inform adaptation. Contribution and causality must be interpreted in line with the evaluation design.</p>
-          <p>Technical references: <a href="https://www.who.int/publications/i/item/9789240092501" target="_blank" rel="noopener noreferrer">WHO RCCE competency framework</a> and <a href="https://www.sbcguidance.org/create/selecting-results" target="_blank" rel="noopener noreferrer">UNICEF guidance on selecting SBC results</a>.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="reveal section" id="training" aria-labelledby="training-title">
-      <div class="container">
-        <p class="eyebrow">Professional development</p>
-        <h2 id="training-title">Professional training and certificates</h2>
-        <div class="cluster-grid">
-          <article class="cluster-card">
-            <p class="scope-label">Health information systems &amp; data quality</p>
-            <h3>Monitoring and data systems</h3>
-            <ul>
-              <li>DHIS-2 Training of Trainers (ToT) — NEOC</li>
-              <li>Data Quality Improvement Plan (DQIP) ToT — Routine Immunization, EPI</li>
-              <li>ToT — ACASUS M&amp;E Checklist Adaptation for Routine Immunization</li>
-            </ul>
-          </article>
-          <article class="cluster-card">
-            <p class="scope-label">Immunization and outbreak response</p>
-            <h3>Immunization programme training</h3>
-            <ul>
-              <li>Initial Routine Immunization (RI) / EPI Training</li>
-              <li>ToT — Rotavirus Vaccine Introduction</li>
-              <li>National ToT — COVID-19</li>
-              <li>ToT — Measles Outbreak Response</li>
-            </ul>
-          </article>
-          <article class="cluster-card">
-            <p class="scope-label">Communication, counselling and public health</p>
-            <h3>Health communication and emergency training</h3>
-            <ul>
-              <li>ToT — Behaviour Change Communication (BCC), Health Promotion Department</li>
-              <li>Interpersonal Communication and Counselling (IPCC) Certificate — Health Promotion Department</li>
-              <li>ToT — WASH</li>
-              <li>EPI Communication Certificate of Attendance (<span class="numeric">11–13 June 2019</span>)</li>
-            </ul>
-          </article>
-          <article class="cluster-card">
-            <p class="scope-label">Language training</p>
-            <h3>English language</h3>
-            <ul>
-              <li>Diploma of English Language — MARS Center (<span class="numeric">2014–2015</span>)</li>
-            </ul>
-          </article>
-        </div>
-        <p class="footnote">Training titles are listed using the information provided for this professional portfolio. Dates are shown only where previously specified.</p>
-        <div class="subsection subsection-last" aria-labelledby="languages-title">
-          <h3 id="languages-title">Working languages</h3>
-          <div class="language-grid">
-            <div class="language-item"><strong>English</strong><span>Professional Working Proficiency</span></div>
-            <div class="language-item"><strong>Pashto</strong><span>Native</span></div>
-            <div class="language-item"><strong>Dari</strong><span>Fluent</span></div>
-            <div class="language-item"><strong>Hindi</strong><span>Working Knowledge</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="reveal section" id="studio" aria-labelledby="studio-title">
-      <div class="container">
-        <p class="eyebrow">Digital health and medical education</p>
-        <h2 id="studio-title">Medical AI Studio</h2>
-        <p class="section-intro">An emerging AI-assisted health communication and medical education initiative currently in pilot development for English, Pashto, and Dari delivery.</p>
-        <div class="grid-2">
-          <article class="card">
-            <h3>Eight-step production workflow</h3>
-            <div class="workflow" aria-label="Eight-step production workflow">
-              <div class="workflow-step">Evidence research</div>
-              <div class="workflow-step">Script and content development</div>
-              <div class="workflow-step">Visual planning and production</div>
-              <div class="workflow-step gate">Medical QA</div>
-              <div class="workflow-step gate">Language QA</div>
-              <div class="workflow-step gate">Visual QA</div>
-              <div class="workflow-step approval">Director approval</div>
-              <div class="workflow-step">Release and publishing</div>
-            </div>
-          </article>
-          <article class="card">
-            <h3>Four mandatory release gates</h3>
-            <ol>
-              <li><strong>Medical QA:</strong> evidence traceability, clinical accuracy, protocol alignment.</li>
-              <li><strong>Language QA:</strong> terminology, translation fidelity, narration, subtitles.</li>
-              <li><strong>Visual QA:</strong> factual visual representation, accessibility, mobile readability.</li>
-              <li><strong>Director Approval:</strong> final review and explicit release authorization.</li>
-            </ol>
-          </article>
-        </div>
-        <h3 class="spaced-heading">Quality bar</h3>
-        <ul class="quality-list">
-          <li>Scientific and clinical claims supported by reliable references.</li>
-          <li>Consistent medical terminology across English, Pashto, and Dari.</li>
-          <li>Clear narration and subtitles readable on mobile screens.</li>
-          <li>No fabricated medical claims or unsupported health promises.</li>
-          <li>Alignment with applicable national protocols and referral guidance.</li>
-        </ul>
-        <div class="callout">
-          <h3>Flagship demonstration pilot</h3>
-          <p>Routine immunization, polio, and zero-dose children, developed as a demonstration concept with synthetic or illustrative materials where applicable.</p>
-          <p><a class="button button-outline" href="medical-ai-studio-pilot.html">View Medical AI Studio Pilot Brief and QA Checklist</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="reveal section" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <p class="eyebrow">Contact and assignment scoping</p>
-        <h2 id="contact-title">Discuss a technical assignment</h2>
-        <div class="contact-grid">
-          <article class="contact-card">
-            <h3>Direct Consultation Channels</h3>
-            <div class="contact-detail">
-              <strong>Primary email</strong>
-              <a href="mailto:farhadmarjan00@gmail.com">farhadmarjan00@gmail.com</a>
-            </div>
-            <div class="contact-detail">
-              <strong>Rapid coordination / WhatsApp</strong>
-              <a href="https://wa.me/93790416812" target="_blank" rel="noopener noreferrer">+93 790 416 812</a>
-            </div>
-            <div class="contact-detail">
-              <strong>Availability</strong>
-              <span>Timezone: UTC+04:30 · Available for remote international STTA and advisory coordination.</span>
-            </div>
-            <div class="contact-actions">
-              <a class="button button-solid" href="mailto:farhadmarjan00@gmail.com?subject=Consultation%20request">Email for Consultation</a>
-              <a class="button button-outline" href="capability-statement.pdf">Capability Statement (PDF)</a>
-              <a class="button button-outline" href="capability-statement.html">HTML / Print Version</a>
-            </div>
-          </article>
-
-          <article class="contact-card">
-            <h3>Scope an Assignment</h3>
-            <p class="form-help">Complete the fields below. The form prepares an email on your device; it does not transmit or store information on this website.</p>
-            <form id="consultation-form" class="form-grid">
-              <div class="field">
-                <label for="contact-name">Name &amp; Organization <span aria-hidden="true">*</span></label>
-                <input id="contact-name" name="name" type="text" autocomplete="name" required>
-              </div>
-              <div class="field">
-                <label for="assignment-focus">Assignment Focus</label>
-                <select id="assignment-focus" name="focus">
-                  <option>RI M&amp;E &amp; Data Quality</option>
-                  <option>Supportive Supervision &amp; Verification Tools</option>
-                  <option>RCCE / SBC Measurement Framework</option>
-                  <option>Training &amp; Capacity Building</option>
-                  <option>Medical AI Studio Multilingual Pilot</option>
-                  <option>Other Public Health Advisory</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="timeline">Expected Timeline / Modality</label>
-                <input id="timeline" name="timeline" type="text" placeholder="e.g., Remote STTA, Q1–Q2">
-              </div>
-              <div class="field">
-                <fieldset>
-                  <legend>Working Languages Needed</legend>
-                  <label class="check-label" for="lang-en"><input id="lang-en" name="languages" type="checkbox" value="English"> English</label>
-                  <label class="check-label" for="lang-ps"><input id="lang-ps" name="languages" type="checkbox" value="Pashto"> Pashto</label>
-                  <label class="check-label" for="lang-fa"><input id="lang-fa" name="languages" type="checkbox" value="Dari"> Dari</label>
-                </fieldset>
-              </div>
-              <div class="field">
-                <label for="scope">Brief Assignment Scope <span aria-hidden="true">*</span></label>
-                <textarea id="scope" name="scope" required placeholder="Briefly describe the programme context, expected outputs, target audience, and any key requirements."></textarea>
-              </div>
-              <div class="form-actions">
-                <button class="button button-solid" type="submit">Prepare Consultation Email</button>
-                <button class="button button-outline" id="copy-brief" type="button">Copy Formatted Brief</button>
-              </div>
-              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-            </form>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <section>
-          <p class="footer-label">Methodology summary</p>
-          <h2>Evidence to programme decisions</h2>
-          <p>Clarifying decision questions, defining indicators and denominators, assessing data sources and limitations, documenting verification steps, disaggregating results, and translating evidence into actionable programme recommendations.</p>
-        </section>
-        <section>
-          <p class="footer-label">Independence &amp; scope notice</p>
-          <h2>Independent professional portfolio</h2>
-          <p>Documented roles reflect team and focal-point contributions within the stated scopes. Public portfolio tools use synthetic data or illustrative templates to protect programme confidentiality. No endorsement by or current affiliation with WHO, UNICEF, MoPH, EMPHNET, or other institutions is implied.</p>
-        </section>
-      </div>
-      <p class="copyright">© <span id="year">2026</span> Farhad Marjan, MD · Independent professional portfolio</p>
-    </div>
-  </footer>
-
-  <script>
+<a class="skip-link" data-key="k1" href="#main">Skip to content</a>
+<div aria-hidden="true" id="progress-bar"></div>
+<header class="hero" id="top">
+<div class="container"><div aria-label="Language / ژبه / زبان" class="lang-toggle" role="group">
+<button aria-pressed="true" data-lang="en" type="button">EN</button>
+<button aria-pressed="false" data-lang="ps" type="button">پښتو</button>
+<button aria-pressed="false" data-lang="fa" type="button">دری</button>
+</div>
+<div class="hero-grid">
+<div class="reveal">
+<p class="eyebrow" data-key="k92">Independent Public Health Consultant</p>
+<p class="availability"><span class="dot"></span><span data-key="k159">Available for remote STTA &amp; hybrid assignments · EN / Pashto / Dari</span></p>
+<h1>Farhad Marjan, MD, FETP, MPH</h1>
+<p class="hero-lead"><span data-key-html="k160"><strong>Routine Immunization Monitoring, Evaluation &amp; Data Quality</strong><br/>
+        Public health programme monitoring, data verification, supportive supervision, performance analysis, and multilingual health communication.</span></p>
+<div aria-label="Primary actions" class="hero-actions">
+<div class="hero-primary-actions">
+<a class="button button-primary" data-key="k2" href="#contact">Request Consultation</a>
+<a class="button button-hero-secondary" data-key="k3" href="#portfolio">Portfolio</a>
+</div>
+<div aria-label="Capability statement resources" class="hero-resource-actions">
+<a class="button button-resource" data-key="k4" href="capability-statement.pdf">Capability Statement · PDF ↓</a>
+<a class="button button-resource" data-key="k5" href="capability-statement.html">Print version ↓</a>
+</div>
+</div>
+</div>
+<aside aria-label="Professional profile" class="profile-card reveal">
+<img alt="Portrait of Farhad Marjan" height="522" loading="eager" src="https://avatars.githubusercontent.com/u/186226072?v=4&amp;s=512" width="512"/>
+<h2>Farhad Marjan</h2>
+<p class="profile-role" data-key="k93">MD · FETP · Independent Public Health Consultant</p>
+<dl class="profile-meta">
+<div><dt data-key="k6">Focus</dt><dd data-key="k7">Immunization M&amp;E · DQA</dd></div>
+<div><dt data-key="k8">Scope</dt><dd data-key="k9">34 provinces · Remote LMIC / EMRO</dd></div>
+<div><dt data-key="k10">Languages</dt><dd data-key="k11">English · Pashto · Dari</dd></div>
+<div><dt data-key="k12">Delivery</dt><dd data-key="k13">Remote · Hybrid · In-country</dd></div>
+</dl>
+<a class="button button-primary" data-key="k2" href="#contact">Request Consultation</a>
+</aside>
+</div>
+<div aria-label="Professional background" class="trust-strip">
+<strong data-key="k145">Background</strong>
+<span data-key="k146">Ministry of Public Health / National EPI</span>
+<span data-key="k147">WHO (APW)</span>
+<span data-key="k148">National Emergency Operations Centre</span>
+<span data-key="k149">EMPHNET FETP</span>
+</div>
+<div aria-label="Key professional highlights" class="credential-grid">
+<div class="credential"><span class="metric-value numeric">10+ years</span><span class="metric-label" data-key="k150">Public health experience</span></div>
+<div class="credential"><span class="metric-value numeric">34 provinces</span><span class="metric-label" data-key="k151">Field monitoring and supervisory exposure</span></div>
+<div class="credential"><span class="metric-value numeric">2019–2026</span><span class="metric-label" data-key="k152">Former National Routine Immunization M&amp;E Focal Point</span></div>
+</div>
+</div>
+</header>
+<nav aria-label="Main navigation" class="site-nav">
+<div class="container nav-inner">
+<a class="brand" href="#top">Farhad Marjan</a>
+<button aria-controls="nav-panel" aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle" id="menu-toggle" type="button">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.75" viewbox="0 0 24 24">
+<path d="M4 7h16M4 12h16M4 17h16"></path>
+</svg>
+</button>
+<div class="nav-panel" id="nav-panel">
+<div class="nav-links">
+<a data-key="k14" href="#about">About</a>
+<a data-key="k15" href="#services">Services</a>
+<a data-key="k3" href="#portfolio">Portfolio</a>
+<a data-key="k16" href="#experience">Experience</a>
+<a data-key="k17" href="#studio">Medical AI Studio</a>
+<a data-key="k18" href="#contact">Contact</a>
+</div>
+<div aria-label="Language / ژبه / زبان" class="lang-toggle" role="group">
+<button aria-pressed="true" data-lang="en" type="button">EN</button>
+<button aria-pressed="false" data-lang="ps" type="button">پښتو</button>
+<button aria-pressed="false" data-lang="fa" type="button">دری</button>
+</div><a class="button button-solid nav-cta" data-key="k2" href="#contact">Request Consultation</a>
+</div>
+</div>
+</nav>
+<main id="main">
+<section aria-labelledby="readiness-title" class="reveal readiness">
+<div class="container">
+<p class="eyebrow" data-key="k94">Engagement &amp; technical readiness</p>
+<h2 data-key="k19" id="readiness-title">Technical support modalities and delivery context</h2>
+<div class="readiness-grid">
+<article class="readiness-card">
+<h3 data-key="k20">Engagement modalities</h3>
+<ul>
+<li data-key="k136">Short-Term Technical Assistance (STTA)</li>
+<li data-key="k137">Remote M&amp;E and desk reviews</li>
+<li data-key="k138">DQA and supervision tool design</li>
+<li data-key="k139">Hybrid advisory and capacity building</li>
+</ul>
+</article>
+<article class="readiness-card">
+<h3 data-key="k21">Systems and technical stack</h3>
+<div class="pill-list">
+<span class="pill">DHIS-2 Training of Trainers (ToT)</span>
+<span class="pill">ACASUS Supervisory Tools</span>
+<span class="pill">DQIP</span>
+<span class="pill">RI Microplanning</span>
+<span class="pill">RCCE / SBC Results Frameworks</span>
+</div>
+</article>
+<article class="readiness-card">
+<h3 data-key="k22">Geographic and programme scope</h3>
+<p data-key="k140">Afghanistan: national and <span class="numeric">34-province</span> subnational programme context. Remote technical support scope for LMIC and EMRO public health and immunization programmes.</p>
+</article>
+<article class="readiness-card">
+<h3 data-key="k23">Trilingual delivery</h3>
+<ul>
+<li data-key="k141">English — Professional Working Proficiency</li>
+<li data-key="k142">Pashto — Native</li>
+<li data-key="k143">Dari — Fluent</li>
+<li data-key="k144">Hindi — Working Knowledge</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="services-title" class="reveal section" id="services">
+<div class="container">
+<p class="eyebrow" data-key="k95">Consultancy services</p>
+<h2 data-key="k24" id="services-title">Four technical service pillars</h2>
+<p class="section-intro" data-key="k96">Proposed individual consultancy services aligned with the documented roles, responsibilities, and experience summarized in this portfolio.</p>
+<div class="service-grid">
+<article class="card">
+<p class="scope-label" data-key="k97">Pillar 1</p>
+<h3 data-key="k25">Routine Immunization M&amp;E &amp; Microplanning</h3>
+<p data-key="k123">Performance monitoring, indicator interpretation, microplan review, implementation follow-up, and evidence-informed programme review.</p>
+<h4 data-key="k26">Typical deliverables</h4>
+<div class="deliverables"><span class="deliverable">Indicator Reference Sheets</span><span class="deliverable">Programme Performance Reviews</span><span class="deliverable">Microplan Revision Templates</span></div>
+</article>
+<article class="card">
+<p class="scope-label" data-key="k98">Pillar 2</p>
+<h3 data-key="k27">Data Quality Assurance &amp; Supervisory Systems</h3>
+<p data-key="k124">Data verification methods, supervisory checklists, evidence documentation, and structured corrective-action follow-up.</p>
+<h4 data-key="k26">Typical deliverables</h4>
+<div class="deliverables"><span class="deliverable">DQA Checklists</span><span class="deliverable">Data Verification Protocols</span><span class="deliverable">Supportive Supervision Frameworks</span><span class="deliverable">Corrective-Action Trackers</span></div>
+</article>
+<article class="card">
+<p class="scope-label" data-key="k99">Pillar 3</p>
+<h3 data-key="k28">RCCE &amp; Health Communication Measurement</h3>
+<p data-key="k125">Results-chain design and monitoring approaches that distinguish communication outputs and exposure from comprehension, determinants, outcomes, and impact.</p>
+<h4 data-key="k26">Typical deliverables</h4>
+<div class="deliverables"><span class="deliverable">RCCE/SBC Results Chains</span><span class="deliverable">Output-to-Outcome Indicator Matrices</span><span class="deliverable">Monitoring &amp; Evaluation Plans</span></div>
+</article>
+<article class="card">
+<p class="scope-label" data-key="k100">Pillar 4</p>
+<h3 data-key="k29">Multilingual Health Education &amp; Medical AI Content</h3>
+<p data-key="k126">Evidence-checked educational content and controlled English, Pashto, and Dari pilot production with defined quality review.</p>
+<h4 data-key="k26">Typical deliverables</h4>
+<div class="deliverables"><span class="deliverable">Evidence-Verified Medical Scripts</span><span class="deliverable">EN / PS / FA Educational Video Pilots</span><span class="deliverable">4-Gate QA Review Workflows</span></div>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="portfolio-title" class="reveal section" id="portfolio">
+<div class="container">
+<p class="eyebrow" data-key="k101">Professional portfolio</p>
+<h2 data-key="k30" id="portfolio-title">Technical products and public-use frameworks</h2>
+<p class="section-intro" data-key="k102">Three practical products demonstrate indicator logic, data-quality review, and supportive supervision. Dashboard content uses synthetic data; the tools are illustrative public-use frameworks.</p>
+<div class="product-grid">
+<article class="card">
+<p class="scope-label" data-key="k103">Synthetic-data demonstration</p>
+<h3 data-key="k31">Synthetic RI Performance Dashboard</h3>
+<p data-key="k127">Interactive demonstration of core immunization indicators, trend review, and programme questions using synthetic data only. It is not an Afghanistan programme dataset or a historical performance result.</p>
+<p data-key="k32"><a data-key="k32" href="products/ri-performance-dashboard.html">Explore the synthetic dashboard →</a></p>
+</article>
+<article class="card">
+<p class="scope-label" data-key="k104">Illustrative public-use framework</p>
+<h3 data-key="k33">DQA Toolkit</h3>
+<p data-key="k128">Illustrative checklist covering completeness, timeliness, consistency, source verification, documentation, and corrective-action tracking. It is not presented as an official ACASUS instrument.</p>
+<p data-key="k34"><a data-key="k34" href="products/data-quality-toolkit.html">View the DQA toolkit →</a></p>
+</article>
+<article class="card">
+<p class="scope-label" data-key="k104">Illustrative public-use framework</p>
+<h3 data-key="k35">Supportive Supervision Framework</h3>
+<p data-key="k129">Demonstration template for structured observation, evidence-based findings, joint problem-solving, action ownership, and follow-up.</p>
+<p data-key="k36"><a data-key="k36" href="products/supportive-supervision-framework.html">View the supervision framework →</a></p>
+</article>
+</div>
+<p class="footnote" data-key="k105">Confidentiality: public examples use synthetic data or illustrative templates. Internal programme records, identifiable information, and restricted institutional materials are not published.</p>
+</div>
+</section>
+<section aria-labelledby="contributions-title" class="reveal section" id="contributions">
+<div class="container">
+<p class="eyebrow" data-key="k106">National programme contributions</p>
+<h2 data-key="k37" id="contributions-title">Three major national public health contributions</h2>
+<p class="section-intro" data-key="k107">Selected contributions across national routine immunization planning, programme monitoring and data quality, and the COVID-19 response. The descriptions distinguish individual responsibilities and team contributions from programme-wide results.</p>
+<div class="grid-2">
+<article class="card programme-card">
+<span class="date numeric">National EPI contribution · 2019–2026</span>
+<h3 data-key="k38">National routine immunization microplanning</h3>
+<p data-key="k130">Contributed as a member of Afghanistan's National EPI team to routine immunization microplanning and its subsequent review process. Available contemporaneous records document technical, training-support, field-coordination and revision-planning contributions.</p>
+<ul>
+<li>Submitted technical review input to the national microplanning concept note, SOP, data-collection forms and format descriptions (2019).</li>
+<li>Contributed to provincial training preparation and support; 2021 workshop materials list a facilitation role, while 2022 records document field-mission assignments and participation in a provincial training report.</li>
+<li>Supported revision-cycle coordination through workshop schedule and budget review, provincial technical communication and follow-up (2024).</li>
+<li>Was included in National EPI coordination for the national microplan review and verification process (2026).</li>
+</ul>
+<p data-key="k131"><strong>Demonstrated capability:</strong> technical review of immunization planning tools, provincial capacity support, operational coordination, and evidence-informed programme review.</p>
+<p class="footnote" data-key="k108">These activities were part of a wider National EPI and partner programme. This summary does not imply sole leadership or independently claim completion of every provincial activity by the individual.</p>
+</article>
+<article class="card programme-card">
+<span class="date">National EPI · September 2019 – 30 July 2026</span>
+<h3 data-key="k39">National EPI monitoring, evaluation and data quality</h3>
+<p data-key="k132">As National Routine Immunization Monitoring &amp; Evaluation Focal Point, supported national and subnational monitoring, data verification, data quality review, and performance follow-up.</p>
+<ul>
+<li>Contributed as a senior member of the National EPI M&amp;E team to monitoring processes and ACASUS-related tools.</li>
+<li>Worked with provincial and district teams and health-provider NGOs on data accuracy, reporting review, and follow-up.</li>
+<li>Supported training and capacity strengthening for provincial supervisors and health-provider personnel.</li>
+<li>Undertook field monitoring, data verification, and supervisory work across all <span class="numeric">34 provinces</span>.</li>
+</ul>
+<p data-key="k133"><strong>Demonstrated capability:</strong> M&amp;E system support, data quality assurance, performance analysis, technical coordination, and capacity building.</p>
+</article>
+<article class="card programme-card">
+<span class="date">COVID-19 response · national operational and advisory contribution</span>
+<h3 data-key="k40">COVID-19 response and public health communication</h3>
+<p data-key="k134">Contributed from the early response phase through public awareness, initial vaccination policy and strategy work, and operational rollout and monitoring.</p>
+<ul>
+<li>Participated in public awareness and health communication activities during the response.</li>
+<li>Contributed as an operational-team member to early COVID-19 vaccination policy, strategy, and rollout processes.</li>
+<li>Supported monitoring and evaluation of vaccine implementation and national-level technical discussions.</li>
+</ul>
+<p data-key="k135"><strong>Demonstrated capability:</strong> emergency-response coordination, risk communication, programme implementation support, and monitoring of vaccination activities.</p>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="about-title" class="reveal section" id="about">
+<div class="container">
+<p class="eyebrow" data-key="k109">Professional profile</p>
+<h2 data-key="k14" id="about-title">About</h2>
+<p class="section-intro" data-key="k110">Public health professional with more than <span class="numeric">10 years</span> of experience in Afghanistan, including nearly seven years as the former National Routine Immunization Monitoring and Evaluation Focal Point with the Ministry of Public Health / National EPI. Experience includes national and subnational monitoring, data verification, data quality improvement, supportive supervision, training, coordination, and corrective-action follow-up, with field monitoring, data verification, and supervisory exposure across all <span class="numeric">34 provinces</span>.</p>
+<p>Professional work has included routine immunization monitoring, contributions to national monitoring tools and processes, COVID-19 public awareness and vaccine rollout, polio campaign monitoring and accountability, and risk communication and health education.</p>
+<div aria-labelledby="education-title" class="subsection">
+<h3 data-key="k41" id="education-title">Education and professional qualifications</h3>
+<div class="experience-grid">
+<article class="role-card">
+<span class="date">In progress · started 1 February 2026</span>
+<h3 data-key="k42">Master of Public Health (MPH), University of the People (UoPeople)</h3>
+<p>Graduate programme currently in progress.</p>
+</article>
+<article class="role-card">
+<span class="date numeric">2008–2014</span>
+<h3 data-key="k43">Doctor of Medicine (MD), Aryana University, Faculty of Medicine</h3>
+</article>
+<article class="role-card">
+<span class="date numeric">2018–2019 · completed</span>
+<h3 data-key="k44">Mid-Level Field Epidemiology Training Program (FETP), EMPHNET</h3>
+</article>
+<article class="role-card">
+<span class="date numeric">2014–2016</span>
+<h3 data-key="k45">Volunteer clinical training in Hematology, Jamhoriat Super-Specialty Hospital</h3>
+<p>Clinical training experience; not a specialist qualification.</p>
+</article>
+<article class="role-card">
+<span class="date numeric">2014–2015</span>
+<h3 data-key="k46">Diploma of English Language, MARS Center</h3>
+</article>
+</div>
+</div>
+<div aria-labelledby="experience-title" id="experience">
+<p class="eyebrow" data-key="k111">Chronological record</p>
+<h3 data-key="k47" id="experience-title">Professional experience</h3>
+<div class="experience-grid">
+<article class="role-card">
+<span class="date numeric">September 2019 – 30 July 2026</span>
+<h3 data-key="k48">National Routine Immunization Monitoring &amp; Evaluation Focal Point</h3>
+<p>Ministry of Public Health / National Expanded Programme on Immunization (EPI)</p>
+<ul>
+<li>Supported national routine immunization monitoring, data verification, data quality review, supportive supervision, and corrective-action follow-up.</li>
+<li>Served as a senior member of the team implementing nationwide routine immunization microplanning across all <span class="numeric">34 provinces</span>, with contributions to two subsequent revision rounds.</li>
+<li>Worked with provincial and district-level teams and health-provider NGOs across Afghanistan.</li>
+<li>Contributed as a member of the National EPI M&amp;E team to development and implementation of ACASUS monitoring tools and related processes.</li>
+<li>Supported training and capacity strengthening for provincial supervisors and health-provider personnel.</li>
+</ul>
+</article>
+<article class="role-card">
+<span class="date numeric">September 2017 – August 2019</span>
+<h3 data-key="k49">National EPI Master Trainer</h3>
+<p>National Expanded Programme on Immunization</p>
+<p>Supported training and capacity-building activities for immunization personnel and programme teams.</p>
+</article>
+<article class="role-card">
+<span class="date numeric">September 2016 – September 2017</span>
+<h3 data-key="k50">Monitoring &amp; Accountability Supervisor</h3>
+<p>National Emergency Operations Centre (NEOC)</p>
+<p>Contributed to monitoring and accountability activities, including campaign-related monitoring and follow-up.</p>
+</article>
+<article class="role-card">
+<span class="date numeric">August 2015 – June 2016</span>
+<h3 data-key="k51">Risk Communication Coordinator (WHO APW)</h3>
+<p>Health Promotion Department, Ministry of Public Health</p>
+<p>Supported risk communication and health education activities, including public-facing information materials and engagement with relevant stakeholders.</p>
+</article>
+<article class="role-card">
+<span class="date numeric">2014–2015</span>
+<h3 data-key="k52">Health Communication Officer</h3>
+<p>SHRDO</p>
+<p>Health communication role.</p>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="competencies-title" class="reveal section" id="competencies">
+<div class="container">
+<p class="eyebrow" data-key="k112">Technical competencies</p>
+<h2 data-key="k53" id="competencies-title">Core competencies and RCCE / SBC measurement</h2>
+<div class="grid-2">
+<article class="card">
+<h3 data-key="k54">Immunization programme M&amp;E</h3>
+<p>Routine immunization performance monitoring, microplanning review, indicator interpretation, data verification, and corrective-action follow-up.</p>
+</article>
+<article class="card">
+<h3 data-key="k55">Data quality and supervisory systems</h3>
+<p>Data-quality review, ACASUS monitoring-tool contribution, field monitoring, supportive supervision, and evidence documentation.</p>
+</article>
+<article class="card">
+<h3 data-key="k56">Campaign monitoring and accountability</h3>
+<p>Polio campaign monitoring, accountability documentation, field follow-up, and communication of findings through programme channels.</p>
+</article>
+<article class="card">
+<h3 data-key="k57">Risk communication and health education</h3>
+<p>WHO APW experience in the MoPH Health Promotion Department, with public-facing health information and stakeholder engagement.</p>
+</article>
+</div>
+<div class="callout">
+<h3 data-key="k58">RCCE and SBC: related, distinct measurement domains</h3>
+<p>Risk Communication and Community Engagement (RCCE) and Social and Behaviour Change (SBC) are related but are not interchangeable. Communication activity counts, material distribution, media spots, and estimated reach are outputs or exposure measures; they do not, by themselves, demonstrate comprehension, behaviour change, service uptake, or health impact.</p>
+<div aria-label="Results measurement chain" class="chain">
+<span class="chain-step">Activities / outputs</span><span aria-hidden="true" class="chain-arrow">→</span>
+<span class="chain-step">Exposure</span><span aria-hidden="true" class="chain-arrow">→</span>
+<span class="chain-step">Comprehension</span><span aria-hidden="true" class="chain-arrow">→</span>
+<span class="chain-step">Determinants</span><span aria-hidden="true" class="chain-arrow">→</span>
+<span class="chain-step">Behaviour / service outcomes</span><span aria-hidden="true" class="chain-arrow">→</span>
+<span class="chain-step">Health impact</span>
+</div>
+<p>Measurement plans should define audience segments, indicators, numerator and denominator, disaggregation, data sources, baselines and targets, quality assurance, ethical safeguards, and how findings inform adaptation. Contribution and causality must be interpreted in line with the evaluation design.</p>
+<p>Technical references: <a data-key="k59" href="https://www.who.int/publications/i/item/9789240092501" rel="noopener noreferrer" target="_blank">WHO RCCE competency framework</a> and <a data-key="k60" href="https://www.sbcguidance.org/create/selecting-results" rel="noopener noreferrer" target="_blank">UNICEF guidance on selecting SBC results</a>.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="training-title" class="reveal section" id="training">
+<div class="container">
+<p class="eyebrow" data-key="k113">Professional development</p>
+<h2 data-key="k61" id="training-title">Professional training and certificates</h2>
+<div class="cluster-grid">
+<article class="cluster-card">
+<p class="scope-label" data-key="k114">Health information systems &amp; data quality</p>
+<h3 data-key="k62">Monitoring and data systems</h3>
+<ul>
+<li>DHIS-2 Training of Trainers (ToT) — NEOC</li>
+<li>Data Quality Improvement Plan (DQIP) ToT — Routine Immunization, EPI</li>
+<li>ToT — ACASUS M&amp;E Checklist Adaptation for Routine Immunization</li>
+</ul>
+</article>
+<article class="cluster-card">
+<p class="scope-label" data-key="k115">Immunization and outbreak response</p>
+<h3 data-key="k63">Immunization programme training</h3>
+<ul>
+<li>Initial Routine Immunization (RI) / EPI Training</li>
+<li>ToT — Rotavirus Vaccine Introduction</li>
+<li>National ToT — COVID-19</li>
+<li>ToT — Measles Outbreak Response</li>
+</ul>
+</article>
+<article class="cluster-card">
+<p class="scope-label" data-key="k116">Communication, counselling and public health</p>
+<h3 data-key="k64">Health communication and emergency training</h3>
+<ul>
+<li>ToT — Behaviour Change Communication (BCC), Health Promotion Department</li>
+<li>Interpersonal Communication and Counselling (IPCC) Certificate — Health Promotion Department</li>
+<li>ToT — WASH</li>
+<li>EPI Communication Certificate of Attendance (<span class="numeric">11–13 June 2019</span>)</li>
+</ul>
+</article>
+<article class="cluster-card">
+<p class="scope-label" data-key="k117">Language training</p>
+<h3 data-key="k65">English language</h3>
+<ul>
+<li>Diploma of English Language — MARS Center (<span class="numeric">2014–2015</span>)</li>
+</ul>
+</article>
+</div>
+<p class="footnote" data-key="k118">Training titles are listed using the information provided for this professional portfolio. Dates are shown only where previously specified.</p>
+<div aria-labelledby="languages-title" class="subsection subsection-last">
+<h3 data-key="k66" id="languages-title">Working languages</h3>
+<div class="language-grid">
+<div class="language-item"><strong>English</strong><span>Professional Working Proficiency</span></div>
+<div class="language-item"><strong>Pashto</strong><span>Native</span></div>
+<div class="language-item"><strong>Dari</strong><span>Fluent</span></div>
+<div class="language-item"><strong>Hindi</strong><span>Working Knowledge</span></div>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="studio-title" class="reveal section" id="studio">
+<div class="container">
+<p class="eyebrow" data-key="k119">Digital health and medical education</p>
+<h2 data-key="k17" id="studio-title">Medical AI Studio</h2>
+<p class="section-intro" data-key="k120">An emerging AI-assisted health communication and medical education initiative currently in pilot development for English, Pashto, and Dari delivery.</p>
+<div class="grid-2">
+<article class="card">
+<h3 data-key="k67">Eight-step production workflow</h3>
+<div aria-label="Eight-step production workflow" class="workflow">
+<div class="workflow-step">Evidence research</div>
+<div class="workflow-step">Script and content development</div>
+<div class="workflow-step">Visual planning and production</div>
+<div class="workflow-step gate">Medical QA</div>
+<div class="workflow-step gate">Language QA</div>
+<div class="workflow-step gate">Visual QA</div>
+<div class="workflow-step approval">Director approval</div>
+<div class="workflow-step">Release and publishing</div>
+</div>
+</article>
+<article class="card">
+<h3 data-key="k68">Four mandatory release gates</h3>
+<ol>
+<li><strong>Medical QA:</strong> evidence traceability, clinical accuracy, protocol alignment.</li>
+<li><strong>Language QA:</strong> terminology, translation fidelity, narration, subtitles.</li>
+<li><strong>Visual QA:</strong> factual visual representation, accessibility, mobile readability.</li>
+<li><strong>Director Approval:</strong> final review and explicit release authorization.</li>
+</ol>
+</article>
+</div>
+<h3 class="spaced-heading" data-key="k69">Quality bar</h3>
+<ul class="quality-list">
+<li>Scientific and clinical claims supported by reliable references.</li>
+<li>Consistent medical terminology across English, Pashto, and Dari.</li>
+<li>Clear narration and subtitles readable on mobile screens.</li>
+<li>No fabricated medical claims or unsupported health promises.</li>
+<li>Alignment with applicable national protocols and referral guidance.</li>
+</ul>
+<div class="callout">
+<h3 data-key="k70">Flagship demonstration pilot</h3>
+<p>Routine immunization, polio, and zero-dose children, developed as a demonstration concept with synthetic or illustrative materials where applicable.</p>
+<p><a class="button button-outline" data-key="k71" href="medical-ai-studio-pilot.html">View Medical AI Studio Pilot Brief and QA Checklist</a></p>
+</div>
+</div>
+</section>
+<section aria-labelledby="contact-title" class="reveal section" id="contact">
+<div class="container">
+<p class="eyebrow" data-key="k121">Contact and assignment scoping</p>
+<h2 data-key="k72" id="contact-title">Discuss a technical assignment</h2>
+<div class="contact-grid">
+<article class="contact-card">
+<h3 data-key="k73">Direct Consultation Channels</h3>
+<div class="contact-detail">
+<strong>Primary email</strong>
+<a href="mailto:farhadmarjan00@gmail.com">farhadmarjan00@gmail.com</a>
+</div>
+<div class="contact-detail">
+<strong>Rapid coordination / WhatsApp</strong>
+<a href="https://wa.me/93790416812" rel="noopener noreferrer" target="_blank">+93 790 416 812</a>
+</div>
+<div class="contact-detail">
+<strong>Availability</strong>
+<span>Timezone: UTC+04:30 · Available for remote international STTA and advisory coordination.</span>
+</div>
+<div class="contact-actions">
+<a class="button button-solid" href="mailto:farhadmarjan00@gmail.com?subject=Consultation%20request">Email for Consultation</a>
+<a class="button button-outline" data-key="k74" href="capability-statement.pdf">Capability Statement (PDF)</a>
+<a class="button button-outline" data-key="k75" href="capability-statement.html">HTML / Print Version</a>
+</div>
+</article>
+<article class="contact-card">
+<h3 data-key="k76">Scope an Assignment</h3>
+<p class="form-help" data-key="k122">Complete the fields below. The form prepares an email on your device; it does not transmit or store information on this website.</p>
+<form class="form-grid" id="consultation-form">
+<div class="field">
+<label data-key="k77" for="contact-name">Name &amp; Organization <span aria-hidden="true">*</span></label>
+<input autocomplete="name" id="contact-name" name="name" required="" type="text"/>
+</div>
+<div class="field">
+<label data-key="k78" for="assignment-focus">Assignment Focus</label>
+<select id="assignment-focus" name="focus">
+<option data-key="k79">RI M&amp;E &amp; Data Quality</option>
+<option data-key="k80">Supportive Supervision &amp; Verification Tools</option>
+<option data-key="k81">RCCE / SBC Measurement Framework</option>
+<option data-key="k82">Training &amp; Capacity Building</option>
+<option data-key="k83">Medical AI Studio Multilingual Pilot</option>
+<option data-key="k84">Other Public Health Advisory</option>
+</select>
+</div>
+<div class="field">
+<label data-key="k85" for="timeline">Expected Timeline / Modality</label>
+<input data-key-ph="k157" id="timeline" name="timeline" placeholder="e.g., Remote STTA, Q1–Q2" type="text"/>
+</div>
+<div class="field">
+<fieldset>
+<legend data-key="k86">Working Languages Needed</legend>
+<label class="check-label" for="lang-en"><input id="lang-en" name="languages" type="checkbox" value="English"/> English</label>
+<label class="check-label" for="lang-ps"><input id="lang-ps" name="languages" type="checkbox" value="Pashto"/> Pashto</label>
+<label class="check-label" for="lang-fa"><input id="lang-fa" name="languages" type="checkbox" value="Dari"/> Dari</label>
+</fieldset>
+</div>
+<div class="field">
+<label data-key="k87" for="scope">Brief Assignment Scope <span aria-hidden="true">*</span></label>
+<textarea data-key-ph="k158" id="scope" name="scope" placeholder="Briefly describe the programme context, expected outputs, target audience, and any key requirements." required=""></textarea>
+</div>
+<div class="form-actions">
+<button class="button button-solid" data-key="k88" type="submit">Prepare Consultation Email</button>
+<button class="button button-outline" data-key="k89" id="copy-brief" type="button">Copy Formatted Brief</button>
+</div>
+<p aria-live="polite" class="form-status" id="form-status" role="status"></p>
+</form>
+</article>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<section>
+<p class="footer-label" data-key="k153">Methodology summary</p>
+<h2 data-key="k90">Evidence to programme decisions</h2>
+<p data-key="k154">Clarifying decision questions, defining indicators and denominators, assessing data sources and limitations, documenting verification steps, disaggregating results, and translating evidence into actionable programme recommendations.</p>
+</section>
+<section>
+<p class="footer-label" data-key="k155">Independence &amp; scope notice</p>
+<h2 data-key="k91">Independent professional portfolio</h2>
+<p data-key="k156">Documented roles reflect team and focal-point contributions within the stated scopes. Public portfolio tools use synthetic data or illustrative templates to protect programme confidentiality. No endorsement by or current affiliation with WHO, UNICEF, MoPH, EMPHNET, or other institutions is implied.</p>
+</section>
+</div>
+<p class="copyright">© <span id="year">2026</span> Farhad Marjan, MD · Independent professional portfolio</p>
+</div>
+</footer>
+<script>
     (() => {
       const menuButton = document.getElementById("menu-toggle");
       const navPanel = document.getElementById("nav-panel");
@@ -1000,6 +1008,6 @@
     }
 </script>
 <!-- Pages build validation: semantic About and Contact section anchors -->
-  <button id="to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
-</body>
+<button aria-label="Back to top" id="to-top" title="Back to top" type="button">↑</button>
+<script defer="" src="assets/i18n.js"></script></body>
 </html>
