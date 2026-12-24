@@ -73,7 +73,12 @@ jobs:
                   width: document.documentElement.clientWidth,
                   scrollWidth: document.documentElement.scrollWidth,
                   direction: document.documentElement.dir,
-                  language: document.documentElement.lang
+                  language: document.documentElement.lang,
+                  offenders: Array.from(document.querySelectorAll('body *')).map(el => {
+                    const r = el.getBoundingClientRect();
+                    const cs = getComputedStyle(el);
+                    return { tag: el.tagName, id: el.id, className: String(el.className || '').slice(0,120), left: Math.round(r.left), right: Math.round(r.right), width: Math.round(r.width), position: cs.position, text: (el.innerText || '').trim().slice(0,80) };
+                  }).filter(el => el.right > innerWidth + 2 || el.left < -2).slice(0,12)
                 }));
                 if (result.scrollWidth > result.width + 1) {
                   throw new Error(size.name + ' ' + lang + ' horizontal overflow: ' + JSON.stringify(result));
