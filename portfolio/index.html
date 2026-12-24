@@ -362,6 +362,93 @@
     [dir="rtl"] .numeric, [dir="rtl"] time, [dir="rtl"] .metric-value, [dir="rtl"] .date{ direction:ltr; unicode-bidi:embed; }
     [dir="rtl"] .hero h1{ letter-spacing:0; }
     @media(max-width:767px){ .nav-panel .lang-toggle{ align-self:flex-start; } }
+
+    /* Mobile RTL overflow protection — Pashto and Dari */
+    @media (max-width: 767px) {
+      html[dir="rtl"], html[dir="rtl"] body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+      }
+      html[dir="rtl"] .container {
+        width: calc(100% - 24px);
+        max-width: var(--container-width);
+      }
+      html[dir="rtl"] .hero-grid,
+      html[dir="rtl"] .credential-grid,
+      html[dir="rtl"] .readiness-grid,
+      html[dir="rtl"] .grid-2,
+      html[dir="rtl"] .service-grid,
+      html[dir="rtl"] .product-grid,
+      html[dir="rtl"] .experience-grid,
+      html[dir="rtl"] .cluster-grid,
+      html[dir="rtl"] .contact-grid,
+      html[dir="rtl"] .workflow,
+      html[dir="rtl"] .language-grid,
+      html[dir="rtl"] .nav-inner,
+      html[dir="rtl"] .nav-panel,
+      html[dir="rtl"] .hero-actions,
+      html[dir="rtl"] .hero-primary-actions,
+      html[dir="rtl"] .hero-resource-actions {
+        min-width: 0;
+        max-width: 100%;
+      }
+      html[dir="rtl"] p,
+      html[dir="rtl"] li,
+      html[dir="rtl"] a,
+      html[dir="rtl"] button,
+      html[dir="rtl"] .brand,
+      html[dir="rtl"] .pill,
+      html[dir="rtl"] .deliverable,
+      html[dir="rtl"] .chain-step,
+      html[dir="rtl"] .workflow-step,
+      html[dir="rtl"] .metric-label,
+      html[dir="rtl"] .profile-meta dd,
+      html[dir="rtl"] .availability {
+        min-width: 0;
+        overflow-wrap: anywhere;
+        word-break: normal;
+        white-space: normal;
+      }
+      html[dir="rtl"] .hero-primary-actions,
+      html[dir="rtl"] .hero-resource-actions {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      html[dir="rtl"] .hero-primary-actions .button,
+      html[dir="rtl"] .hero-resource-actions .button,
+      html[dir="rtl"] .nav-cta {
+        width: 100%;
+        min-width: 0;
+        white-space: normal;
+        line-height: 1.5;
+      }
+      html[dir="rtl"] .brand { white-space: normal; }
+      html[dir="rtl"] .profile-meta div {
+        grid-template-columns: minmax(0, .7fr) minmax(0, 1fr);
+        gap: 8px;
+      }
+      html[dir="rtl"] .profile-meta dd { text-align: start; }
+      html[dir="rtl"] .trust-strip span:not(:last-child)::after {
+        margin-inline-start: 10px;
+        margin-inline-end: 0;
+      }
+      html[dir="rtl"] img,
+      html[dir="rtl"] svg,
+      html[dir="rtl"] video,
+      html[dir="rtl"] iframe {
+        max-width: 100%;
+      }
+    }
+    @media (max-width: 380px) {
+      html[dir="rtl"] .language-grid,
+      html[dir="rtl"] .workflow {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      html[dir="rtl"] .hero h1 {
+        font-size: clamp(1.65rem, 7vw, 2rem);
+      }
+    }
+
 </style>
 <script>try{var l=localStorage.getItem('fm-lang');if(l&&l!=='en'){document.documentElement.lang=l;document.documentElement.dir='rtl';}}catch(e){}</script></head>
 <body>
