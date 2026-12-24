@@ -1,4 +1,6 @@
-# Farhad Marjan, MD, FETP, MPH
+# Farhad Marjan, MD
+
+**Independent Public Health Consultant**
 
 ### Public Health & Routine Immunization Monitoring and Evaluation
 
@@ -58,8 +60,7 @@ My technical approach emphasizes clear audience definitions, evidence-informed m
 
 - Pashto — Native
 - Dari — Fluent
-- English — Professional Working Proficiency
-- Hindi — Working knowledge
+- English — Fluent
 
 ## Proposed Consultancy Focus
 
