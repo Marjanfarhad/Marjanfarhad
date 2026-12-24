@@ -33,6 +33,61 @@ jobs:
           grep -q 'id="contact"' portfolio/index.html
           grep -q 'capability-statement.pdf' portfolio/index.html
 
+      - name: Install browser for PDF and responsive QA
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Generate current A4 capability statement PDF and run responsive checks
+        run: |
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          const path = require('path');
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const page = await browser.newPage();
+            const entry = 'file://' + path.resolve('portfolio/capability-statement.html');
+            await page.goto(entry, { waitUntil: 'networkidle' });
+            await page.emulateMedia({ media: 'print' });
+            await page.pdf({
+              path: 'portfolio/capability-statement.pdf',
+              format: 'A4',
+              printBackground: true,
+              preferCSSPageSize: true
+            });
+            await page.emulateMedia({ media: 'screen' });
+            const home = 'file://' + path.resolve('portfolio/index.html');
+            await page.goto(home, { waitUntil: 'networkidle' });
+            const sizes = [
+              { name: 'mobile-390', width: 390, height: 844 },
+              { name: 'tablet-768', width: 768, height: 1024 },
+              { name: 'desktop-1440', width: 1440, height: 900 }
+            ];
+            for (const size of sizes) {
+              await page.setViewportSize({ width: size.width, height: size.height });
+              for (const lang of ['en', 'ps', 'fa']) {
+                const button = page.locator('[data-lang="' + lang + '"]');
+                await button.click();
+                await page.waitForTimeout(150);
+                const result = await page.evaluate(() => ({
+                  width: document.documentElement.clientWidth,
+                  scrollWidth: document.documentElement.scrollWidth,
+                  direction: document.documentElement.dir,
+                  language: document.documentElement.lang
+                }));
+                if (result.scrollWidth > result.width + 1) {
+                  throw new Error(size.name + ' ' + lang + ' horizontal overflow: ' + JSON.stringify(result));
+                }
+                if ((lang === 'ps' || lang === 'fa') && result.direction !== 'rtl') {
+                  throw new Error(lang + ' did not set RTL direction: ' + JSON.stringify(result));
+                }
+                console.log('PASS', size.name, lang, JSON.stringify(result));
+              }
+            }
+            await browser.close();
+          })().catch(error => { console.error(error); process.exit(1); });
+          NODE
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
