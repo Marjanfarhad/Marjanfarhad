@@ -66,7 +66,7 @@ jobs:
             for (const size of sizes) {
               await page.setViewportSize({ width: size.width, height: size.height });
               for (const lang of ['en', 'ps', 'fa']) {
-                const button = page.locator('[data-lang="' + lang + '"]');
+                const button = page.locator('[data-lang="' + lang + '"]').first();
                 await button.click();
                 await page.waitForTimeout(150);
                 const result = await page.evaluate(() => ({
