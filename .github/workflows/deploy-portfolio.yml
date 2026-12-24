@@ -43,6 +43,7 @@ jobs:
           node <<'NODE'
           const { chromium } = require('playwright');
           const path = require('path');
+          const fs = require('fs');
           (async () => {
             const browser = await chromium.launch({ headless: true });
             const page = await browser.newPage();
@@ -56,37 +57,65 @@ jobs:
               preferCSSPageSize: true
             });
             await page.emulateMedia({ media: 'screen' });
-            const home = 'file://' + path.resolve('portfolio/index.html');
-            await page.goto(home, { waitUntil: 'networkidle' });
+            function htmlFiles(dir) {
+              return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+                const full = path.join(dir, entry.name);
+                if (entry.isDirectory()) return htmlFiles(full);
+                return entry.isFile() && entry.name.toLowerCase().endsWith('.html') ? [full] : [];
+              });
+            }
+            const pages = htmlFiles('portfolio').sort();
+            const languagePages = new Set([
+              'portfolio/index.html',
+              'portfolio/evidence-register.html',
+              'portfolio/case-studies/routine-immunization-microplanning.html',
+              'portfolio/case-studies/routine-immunization-monitoring-data-quality.html',
+              'portfolio/case-studies/covid-19-response-communication.html',
+              'portfolio/case-studies/mers-cchf-risk-communication.html'
+            ]);
             const sizes = [
               { name: 'mobile-390', width: 390, height: 844 },
               { name: 'tablet-768', width: 768, height: 1024 },
               { name: 'desktop-1440', width: 1440, height: 900 }
             ];
-            for (const size of sizes) {
-              await page.setViewportSize({ width: size.width, height: size.height });
-              for (const lang of ['en', 'ps', 'fa']) {
-                const button = page.locator('[data-lang="' + lang + '"]').first();
-                await button.click();
-                await page.waitForTimeout(150);
-                const result = await page.evaluate(() => ({
-                  width: document.documentElement.clientWidth,
-                  scrollWidth: document.documentElement.scrollWidth,
-                  direction: document.documentElement.dir,
-                  language: document.documentElement.lang,
-                  offenders: Array.from(document.querySelectorAll('body *')).map(el => {
-                    const r = el.getBoundingClientRect();
-                    const cs = getComputedStyle(el);
-                    return { tag: el.tagName, id: el.id, className: String(el.className || '').slice(0,120), left: Math.round(r.left), right: Math.round(r.right), width: Math.round(r.width), position: cs.position, text: (el.innerText || '').trim().slice(0,80) };
-                  }).filter(el => el.right > innerWidth + 2 || el.left < -2).slice(0,12)
-                }));
-                if (result.scrollWidth > result.width + 1) {
-                  throw new Error(size.name + ' ' + lang + ' horizontal overflow: ' + JSON.stringify(result));
+            for (const file of pages) {
+              await page.goto('file://' + path.resolve(file), { waitUntil: 'networkidle' });
+              const availableLanguages = await page.locator('[data-lang]').evaluateAll(els =>
+                Array.from(new Set(els.map(el => el.getAttribute('data-lang')).filter(Boolean)))
+              );
+              if (languagePages.has(file) && !['en', 'ps', 'fa'].every(lang => availableLanguages.includes(lang))) {
+                throw new Error(file + ' is missing one or more EN/PS/FA language controls: ' + JSON.stringify(availableLanguages));
+              }
+              const languages = languagePages.has(file) ? ['en', 'ps', 'fa'] : (availableLanguages.length ? availableLanguages : [null]);
+              for (const size of sizes) {
+                await page.setViewportSize({ width: size.width, height: size.height });
+                for (const lang of languages) {
+                  if (lang) {
+                    const button = page.locator('[data-lang="' + lang + '"]').first();
+                    await button.click();
+                    await page.waitForTimeout(100);
+                  }
+                  const result = await page.evaluate(() => ({
+                    width: document.documentElement.clientWidth,
+                    scrollWidth: document.documentElement.scrollWidth,
+                    direction: document.documentElement.dir,
+                    language: document.documentElement.lang,
+                    offenders: Array.from(document.querySelectorAll('body *')).map(el => {
+                      const r = el.getBoundingClientRect();
+                      return { tag: el.tagName, id: el.id, className: String(el.className || '').slice(0,120), left: Math.round(r.left), right: Math.round(r.right), width: Math.round(r.width), text: (el.innerText || '').trim().slice(0,80) };
+                    }).filter(el => el.right > innerWidth + 2 || el.left < -2).slice(0,12)
+                  }));
+                  if (result.scrollWidth > result.width + 1) {
+                    throw new Error(file + ' ' + size.name + ' ' + (lang || 'default') + ' horizontal overflow: ' + JSON.stringify(result));
+                  }
+                  if (lang === 'en' && result.direction !== 'ltr') {
+                    throw new Error(file + ' English did not set LTR direction: ' + JSON.stringify(result));
+                  }
+                  if ((lang === 'ps' || lang === 'fa') && result.direction !== 'rtl') {
+                    throw new Error(file + ' ' + lang + ' did not set RTL direction: ' + JSON.stringify(result));
+                  }
+                  console.log('PASS', file, size.name, lang || 'default', JSON.stringify(result));
                 }
-                if ((lang === 'ps' || lang === 'fa') && result.direction !== 'rtl') {
-                  throw new Error(lang + ' did not set RTL direction: ' + JSON.stringify(result));
-                }
-                console.log('PASS', size.name, lang, JSON.stringify(result));
               }
             }
             await browser.close();
