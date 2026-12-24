@@ -363,6 +363,89 @@
     [dir="rtl"] .hero h1{ letter-spacing:0; }
     @media(max-width:767px){ .nav-panel .lang-toggle{ align-self:flex-start; } }
 
+
+    /* RTL mobile layout containment: prevent intrinsic-width children from expanding the viewport */
+    @media (max-width: 767px) {
+      html[dir="rtl"] {
+        inline-size: 100%;
+        max-inline-size: 100%;
+        overflow-x: clip !important;
+      }
+      html[dir="rtl"] body {
+        inline-size: 100%;
+        max-inline-size: 100%;
+        min-inline-size: 0;
+        overflow-x: clip !important;
+      }
+      html[dir="rtl"] body *,
+      html[dir="rtl"] body *::before,
+      html[dir="rtl"] body *::after {
+        box-sizing: border-box;
+      }
+      html[dir="rtl"] main,
+      html[dir="rtl"] header,
+      html[dir="rtl"] footer,
+      html[dir="rtl"] section,
+      html[dir="rtl"] nav,
+      html[dir="rtl"] .container,
+      html[dir="rtl"] .hero-grid,
+      html[dir="rtl"] .section,
+      html[dir="rtl"] .card,
+      html[dir="rtl"] .role-card,
+      html[dir="rtl"] .cluster-card,
+      html[dir="rtl"] .contact-card,
+      html[dir="rtl"] .profile-card {
+        min-inline-size: 0;
+        max-inline-size: 100%;
+      }
+      html[dir="rtl"] .hero-grid > *,
+      html[dir="rtl"] .container > *,
+      html[dir="rtl"] .grid-2 > *,
+      html[dir="rtl"] .service-grid > *,
+      html[dir="rtl"] .product-grid > *,
+      html[dir="rtl"] .experience-grid > *,
+      html[dir="rtl"] .cluster-grid > *,
+      html[dir="rtl"] .contact-grid > *,
+      html[dir="rtl"] .credential-grid > *,
+      html[dir="rtl"] .readiness-grid > *,
+      html[dir="rtl"] .workflow > *,
+      html[dir="rtl"] .language-grid > *,
+      html[dir="rtl"] .nav-inner > *,
+      html[dir="rtl"] .nav-panel > *,
+      html[dir="rtl"] .hero-actions > *,
+      html[dir="rtl"] .hero-primary-actions > *,
+      html[dir="rtl"] .hero-resource-actions > * {
+        min-inline-size: 0;
+        max-inline-size: 100%;
+      }
+      html[dir="rtl"] :where(p, li, a, button, label, strong, span, dt, dd, h1, h2, h3, h4, .pill, .deliverable, .chain-step, .workflow-step, .metric-label, .availability) {
+        overflow-wrap: anywhere;
+      }
+      html[dir="rtl"] :where(img, svg, video, iframe, canvas, object, embed) {
+        max-inline-size: 100% !important;
+        block-size: auto;
+      }
+      html[dir="rtl"] :where(pre, code, table) {
+        max-inline-size: 100%;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+      html[dir="rtl"] .profile-meta div {
+        display: grid;
+        grid-template-columns: minmax(0, .7fr) minmax(0, 1fr);
+        align-items: start;
+      }
+      html[dir="rtl"] .profile-meta dt,
+      html[dir="rtl"] .profile-meta dd {
+        min-inline-size: 0;
+        overflow-wrap: anywhere;
+      }
+      html[dir="rtl"] .trust-strip {
+        min-inline-size: 0;
+        max-inline-size: 100%;
+      }
+    }
+
     /* Mobile RTL overflow protection — Pashto and Dari */
     @media (max-width: 767px) {
       html[dir="rtl"], html[dir="rtl"] body {
